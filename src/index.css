@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ink-950 text-sand-50 antialiased;
+    font-feature-settings: 'ss01' on;
+  }
+  ::selection {
+    @apply bg-miami-500/40 text-white;
+  }
+}
