@@ -353,111 +353,326 @@ export const seedEntries: SeedEntry[] = [
   {
     slug: 'gta-6-vehicles-list',
     category: 'vehicles',
-    title: 'GTA 6 Vehicles List & Database',
-    seo_title: 'GTA 6 Vehicles List – Confirmed Cars, Boats & Aircraft Database',
+    title: 'GTA 6 Vehicles List: Every Confirmed Car, Boat & Aircraft',
+    seo_title: 'GTA 6 Vehicles List – Every Confirmed Car, Boat & Plane So Far',
     meta_description:
-      'GTA 6 vehicles database: every car, boat, and aircraft confirmed from official trailers and screenshots, with classes, inspirations, and what the vehicle lineup means for gameplay.',
+      'A GTA 6 vehicles list built only on official material: the cars, boats, motorcycles and aircraft physically seen in Rockstar\'s trailers and screenshots, with classes and sources.',
     excerpt:
-      'Every vehicle confirmed from official GTA VI material, from Vice City strip cars to Keys boats, with the real-world inspiration behind each design.',
+      'Every vehicle physically seen in Rockstar\'s official GTA VI footage and screenshots, organized by class, with honest labels for what is named versus only seen.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Official_Cover_Art_landscape.12.uu2irr.2_a.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games cover artwork for Grand Theft Auto VI showing the characters and vehicles of Leonida.',
     body: [
       {
         type: 'paragraph',
-        text: 'GTA VI\'s trailers showcase a vehicle lineup that reflects modern Florida: overweight luxury sedans, slammed lowriders, airboats for the wetlands, and supercars on Vice City\'s Ocean Drive. This database tracks every confirmed vehicle and the real-world design it draws from. Rockstar has not published official names for most vehicles yet, so entries use descriptive names from the trailers and the community names that have stuck.',
+        text: 'GTA VI has no complete official vehicle list yet. Rockstar has not published one, so the honest answer to "how many vehicles are in GTA 6" is: more than 100 have been spotted across the trailers, official screenshots, and released-game coverage, but only what physically appears in official media can be confirmed. This page tracks exactly that: the vehicle types Rockstar\'s own material shows, organized by class, with the source of each sighting.',
       },
       {
         type: 'heading',
-        text: 'Confirmed from the trailers',
-      },
-      {
-        type: 'table',
-        headers: ['Vehicle (descriptive)', 'Class', 'Real-world inspiration', 'Where it appears'],
-        rows: [
-          ['Red convertible coupe', 'Sports', 'C4 Chevrolet Corvette (C4, 1980s)', 'Announcement trailer Vice City strip'],
-          ['Blue lowrider sedan', 'Muscle', 'Chevrolet Impala style lowrider', 'Vice City night scenes'],
-          ['White sports sedan', 'Sports', 'Dodge Charger inspired', 'Highway chase footage'],
-          ['Airboat', 'Boats', 'Florida wetlands airboat', 'Swamp and wetland scenes'],
-          ['Black SUV convoy', 'SUVs', 'Escalade class convoy', 'Downtown sequence'],
-          ['Police cruiser', 'Emergency', 'Florida Highway Patrol style', 'Chase scenes'],
-        ],
-      },
-      {
-        type: 'heading',
-        text: 'What the lineup tells us about gameplay',
-      },
-      {
-        type: 'paragraph',
-        text: 'The variety on display, from airboats to supercars, tells you that water and land travel are treated as equally first-class. The Keys regions and wetlands make boats a daily vehicle rather than an occasional novelty, something no previous GTA has committed to this heavily.',
-      },
-      {
-        type: 'heading',
-        text: 'Vehicle customization',
-      },
-      {
-        type: 'paragraph',
-        text: 'Trailer footage shows a Vice City strip with multiple modifications on display cars, from lowered suspensions to custom paint. Expect a full customization loop at Los Santos Customs-equivalent shops, with Florida-style aesthetics: neon underglow, fruity paint, and more.',
-      },
-    ],
-    fields: {
-      totalConfirmed: 'Trailers confirm 6+ vehicle types; full list TBD',
-      classes: 'Sports, Muscle, SUVs, Boats, Emergency',
-      customization: 'Confirmed visual customization in trailers',
-    },
-    related_slugs: ['gta-6-map-overview', 'gta-6-vs-gta-5', 'vice-city', 'gta-6-beginners-guide'],
-  },
-  {
-    slug: 'gta-6-car-classes-guide',
-    category: 'vehicles',
-    title: 'GTA 6 Car Classes Explained',
-    seo_title: 'GTA 6 Car Classes Explained – Sports, Muscle, Off-Road & More',
-    meta_description:
-      'How car classes work in GTA 6: what sports, muscle, off-road, and sedan classes mean for handling, missions, and Vice City driving.',
-    excerpt:
-      'A practical explainer of vehicle classes in GTA VI and how each class is likely to behave, based on GTA V mechanics and what the trailers show.',
-    body: [
-      {
-        type: 'paragraph',
-        text: 'GTA VI inherits the vehicle class system GTA V established: cars are grouped by class, and each class handles differently. While Rockstar has not published full stats, the trailer footage and GTA V\'s framework tell us a lot about what to expect.',
-      },
-      {
-        type: 'heading',
-        text: 'The core classes',
+        text: 'How this list is built (and why it is short on names)',
       },
       {
         type: 'list',
         items: [
-          'Sports: high top speed, twitchy handling, the Vice City strip default.',
-          'Muscle: heavy, torquey, built for straight-line speed and low-speed control.',
-          'Sedans: everyday traffic, moderate everything, often overlooked but durable.',
-          'Off-Road: raised suspension and four-wheel drive for wetlands and construction zones.',
-          'Boats: from airboats to speedboats, essential for Keys and wetland travel.',
+          'Confirmed: any vehicle physically visible in a Rockstar trailer, screenshot, or the released game\'s official material.',
+          'Community tracking: the GTA Wiki vehicle tracker lists only vehicles seen on screen, but most of its names are descriptive rather than official.',
+          'Not here: leak-derived names, datamined stats, and "expected" totals. Those shift constantly and cannot be verified.',
         ],
       },
       {
         type: 'heading',
-        text: 'How to think about class choice',
+        text: 'Vehicles confirmed in official GTA VI media',
+      },
+      {
+        type: 'table',
+        headers: ['Vehicle (descriptive)', 'Class', 'Confirmed where'],
+        rows: [
+          ['Sports convertible (Vice City strip)', 'Sports car', 'Announcement trailer, Vice City beachfront'],
+          ['Lowrider sedan', 'Muscle', 'Trailer 2, Vice City night scenes'],
+          ['Modern SUV convoy', 'SUV', 'Trailer 2, downtown sequences'],
+          ['Pickup trucks (multiple styles)', 'Off-road / utility', 'Trailer 2 and official screenshots, inland regions'],
+          ['Airboat (incl. Airboat 09 variant)', 'Boat', 'Announcement trailer and official screenshots, wetlands and Grassrivers'],
+          ['Seashark-class personal watercraft', 'Boat', 'Official screenshots, Vice City waterfront'],
+          ['Sport bike and cruiser motorcycles', 'Motorcycle', 'Trailer 2 and An Extended Look, Vice City roads'],
+          ['Lifeguard / rescue utility vehicle', 'Emergency', 'Trailer 2, Vice City beach'],
+          ['Police cruisers (multiple variants)', 'Emergency', 'All trailers and released-game chase footage'],
+          ['Helicopters and light aircraft', 'Aircraft', 'Trailer 2 and An Extended Look, Vice City airspace'],
+          ['Commercial airliner (airport scenes)', 'Aircraft', 'An Extended Look, Leonida airport'],
+          ['Freight trains (regional rail)', 'Train', 'Trailer 2 and official screenshots, inland Leonida'],
+        ],
+      },
+      {
+        type: 'heading',
+        text: 'Returning GTA vehicles spotted so far',
       },
       {
         type: 'paragraph',
-        text: 'In GTA V, class mattered for both performance and mission design: some missions gave you specific vehicles, and free-roam chases favored specific classes. GTA VI\'s two-protagonist structure suggests vehicle choice matters even more in missions where one character drives while the other operates. The trailer\'s emphasis on water regions makes boat handling a real skill for the first time in the series.',
+        text: 'Not everything is new. The GTA Wiki vehicle tracker records returning models physically visible in official footage, including the Sentinel Classic cabriolet, the Banshee, the Bison, the Dashound bus, the Phantom truck line, the Sovereign motorcycle, and the Buzzard helicopter. That mix matters: it suggests GTA VI carries forward a familiar garage while adding a large Florida-specific lineup around it.',
+      },
+      {
+        type: 'heading',
+        text: 'What the lineup tells you about gameplay',
+      },
+      {
+        type: 'paragraph',
+        text: 'Two patterns are visible without any leaks. First, water is daily transportation: airboats in the wetlands, personal watercraft at the beach, and boat trailers behind trucks all appear in official material, which no previous GTA committed to this heavily. Second, the emergency and rescue presence (lifeguard vehicles, multiple police variants, a rescue ATV) matches a map built around beaches, water, and crowds.',
+      },
+      {
+        type: 'quote',
+        text: 'Players can explore Leonida on foot or using a variety of vehicles, including cars, motorcycles, boats and aircraft.',
+        cite: 'GTA Wiki, Grand Theft Auto VI article',
+      },
+      {
+        type: 'heading',
+        text: 'Sources and update policy',
+      },
+      {
+        type: 'paragraph',
+        text: 'Primary sources: Rockstar\'s official GTA VI trailers, screenshots, and released-game media, cross-checked against the GTA Wiki vehicle tracker (gta.fandom.com/wiki/Vehicles_in_GTA_VI), which only lists vehicles physically seen in official content. This page grows as vehicles are confirmed in official material; it will never list leak-derived names as fact.',
       },
     ],
     fields: {
-      appliesTo: 'Cars, trucks, boats, and motorcycles',
-      basedOn: 'GTA V class framework + confirmed trailer footage',
+      confirmedCount: '100+ vehicle sightings across official media; exact total unconfirmed',
+      classes: 'Sports, Muscle, SUV, Off-road, Motorcycle, Boat, Aircraft, Emergency, Train',
+      naming: 'Most vehicle names are descriptive; Rockstar has published no official list',
+      sources: 'Rockstar official media; GTA Wiki Vehicles in GTA VI tracker',
     },
-    related_slugs: ['gta-6-vehicles-list', 'gta-6-beginners-guide', 'gta-6-map-overview', 'gta-6-vs-gta-5'],
+    related_slugs: ['gta-6-car-classes-guide', 'gta-6-map-overview', 'vice-city', 'grassrivers', 'gta-6-vs-gta-5'],
+  },
+  {
+    slug: 'gta-6-car-classes-guide',
+    category: 'vehicles',
+    title: 'GTA 6 Car Classes Explained: Handling, Choice & Gameplay',
+    seo_title: 'GTA 6 Car Classes Explained – Sports, Muscle, Off-Road & Boats',
+    meta_description:
+      'How car classes work in GTA 6: what the trailers confirm about sports cars, muscle, off-road trucks, motorcycles, and boats, and how to pick the right vehicle in Leonida.',
+    excerpt:
+      'A practical explainer of GTA VI vehicle classes: what each class is for, what official footage confirms about handling, and how the map changes your choice.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Grassrivers_08.0x-z0h-he35zo.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI screenshot from the Grassrivers wetlands, where off-road vehicles and airboats matter most.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'GTA VI groups vehicles into classes the way GTA V did: cars by performance and body style, plus separate families for motorcycles, boats, aircraft, and service vehicles. Rockstar has not published handling stats, so this page explains what each class is for, what official footage actually shows, and how Leonida\'s map changes which class you reach for.',
+      },
+      {
+        type: 'heading',
+        text: 'The classes visible in official footage',
+      },
+      {
+        type: 'table',
+        headers: ['Class', 'What official footage shows', 'Where it shines in Leonida'],
+        rows: [
+          ['Sports / super cars', 'Convertibles and low sleek coupes on the Vice City beachfront and nightlife scenes', 'Vice City streets and the coastal highway'],
+          ['Muscle cars', 'Loud, heavy coupes in city and suburb scenes', 'Straight roads and getaways with presence'],
+          ['Sedans and everyday traffic', 'Dense modern traffic across all trailers', 'Blending in, daily driving, first jobs'],
+          ['SUVs and pickups', 'Convoy scenes and work sites, from luxury SUVs to farm pickups', 'Suburbs, Ambrosia, and rural routes'],
+          ['Off-road and swamp rigs', 'Swamp buggy and raised trucks near the wetlands', 'Grassrivers and the interior'],
+          ['Motorcycles', 'Sport bikes and cruisers weaving through traffic', 'Dense Vice City traffic and fast singles'],
+          ['Boats and personal watercraft', 'Airboats, speedboats, and jet-ski style craft at docks and beaches', 'Leonida Keys, Grassrivers, every coastline'],
+          ['Aircraft', 'Light planes and helicopters at airports and over the city', 'Cross-state travel and escapes'],
+        ],
+      },
+      {
+        type: 'heading',
+        text: 'How class choice changes with the map',
+      },
+      {
+        type: 'paragraph',
+        text: 'In GTA V, class mostly mattered on roads. In GTA VI, the map itself picks your class: the Keys and Grassrivers make boats a daily tool instead of a novelty, the wetlands reward the swamp buggy and airboat over anything fast on asphalt, and Vice City\'s dense traffic favors motorcycles and small, quick cars over long supercars. Expect missions to lean on this: a getaway that starts downtown can end in an airboat, and the trailers show exactly those transitions.',
+      },
+      {
+        type: 'heading',
+        text: 'What is not confirmed',
+      },
+      {
+        type: 'paragraph',
+        text: 'Specific top speeds, grip values, and per-vehicle class lists are not published by Rockstar, and sites that printed exact stat tables before launch were estimating. Treat any stat table you see elsewhere as speculation until the released game confirms it. This page sticks to what the footage shows.',
+      },
+    ],
+    fields: {
+      appliesTo: 'Cars, trucks, motorcycles, boats, and aircraft',
+      basedOn: 'GTA V class framework plus confirmed official footage',
+      statsStatus: 'No official handling stats published',
+    },
+    related_slugs: ['gta-6-vehicles-list', 'gta-6-map-overview', 'grassrivers', 'leonida-keys', 'gta-6-beginners-guide'],
+  },
+  {
+    slug: 'gta-6-vehicle-customization',
+    category: 'vehicles',
+    title: 'GTA 6 Vehicle Customization: What the Trailers Confirm',
+    seo_title: 'GTA 6 Vehicle Customization – Confirmed Visual Mods & Car Culture',
+    meta_description:
+      'What GTA 6 vehicle customization confirms from official footage: lowered suspensions, custom paint, and the Florida car culture of Vice City, plus what remains unconfirmed.',
+    excerpt:
+      'Vice City\'s car culture is on display in every trailer. Here is what GTA VI\'s customization actually shows, and what is still guesswork.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Vice_City_14.0fu8u9jh5hkg7.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI Vice City scene, home of the on-screen car customization culture.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Vehicle customization in GTA VI is visible culture first, menu second. Official footage shows lowered suspensions, custom paint, and heavily modified cruisers across Vice City\'s beachfront, matching the real Miami lowrider and donk scene the city is modeled on.',
+      },
+      {
+        type: 'heading',
+        text: 'What official footage shows',
+      },
+      {
+        type: 'list',
+        items: [
+          'Visibly lowered cars and custom-stanced cruisers parked along the Vice City strip.',
+          'Bold paint and liveries on sports cars in nightlife scenes.',
+          'A modified Airboat 09 variant shown in Rockstar\'s own promotional screenshots, proof that even boats get the treatment.',
+          'Work trucks and emergency vehicles in stock trim, which suggests modification targets player vehicles rather than world filler.',
+        ],
+      },
+      {
+        type: 'heading',
+        text: 'What is reasonable to expect',
+      },
+      {
+        type: 'paragraph',
+        text: 'Every recent GTA has sold a customization loop through in-game shops, and GTA VI\'s trailer footage shows enough modified traffic to make that loop near certain. But the shop names, mod categories, and prices are not official yet. When they are confirmed, this page will list them with sources.',
+      },
+    ],
+    fields: {
+      focus: 'Visual customization confirmed on screen',
+      expectation: 'Full mod shop loop expected but not yet officially detailed',
+    },
+    related_slugs: ['gta-6-vehicles-list', 'vice-city', 'gta-6-car-classes-guide'],
+  },
+  {
+    slug: 'gta-6-boats-watercraft-guide',
+    category: 'vehicles',
+    title: 'GTA 6 Boats & Watercraft: Airboats, Jetskis & More',
+    seo_title: 'GTA 6 Boats & Watercraft – Airboats, Jetskis & Keys Travel Guide',
+    meta_description:
+      'GTA 6 boats and watercraft guide: the airboats, speedboats, and personal watercraft confirmed in official media, and how water travel works across Leonida\'s Keys and wetlands.',
+    excerpt:
+      'Water is daily transportation in GTA VI. The boats and personal watercraft confirmed in official footage, and where each one fits in Leonida.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Leonida_Keys_06.0eapr3hbeyewx.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI screenshot of the Leonida Keys, where boats are the main way to travel between islands.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'GTA VI is the first GTA where a boat is a realistic daily driver. The state of Leonida is coastal: the Keys are islands, the Grassrivers are wetlands, and even Vice City is a beach city. Rockstar\'s official material shows more watercraft than any previous game in the series.',
+      },
+      {
+        type: 'heading',
+        text: 'Watercraft confirmed in official media',
+      },
+      {
+        type: 'list',
+        items: [
+          'Airboat: the wetland icon, seen from the announcement trailer onward and used in Grassrivers scenes.',
+          'Airboat 09: a modified airboat variant shown in Rockstar\'s own promotional screenshots.',
+          'Seashark-class personal watercraft: jet-ski style craft at Vice City\'s beaches and docks.',
+          'Speedboats and runabouts: moored at marinas and Keys docks across multiple trailer scenes.',
+          'A kayak: the GTA Wiki tracker records a Crest-class kayak among the confirmed boats.',
+          'Boat trailers: visible being towed behind trucks, confirming road-to-water launches as a gameplay loop.',
+        ],
+      },
+      {
+        type: 'heading',
+        text: 'How water travel changes the game',
+      },
+      {
+        type: 'paragraph',
+        text: 'Previous GTA games treated water as a barrier with a jet ski as a toy. GTA VI\'s map makes it infrastructure: bridges connect the Keys for drivers, but shallow wetlands and open water give boats their own routes. Smuggling characters like Brian Heder are built around this, and police boats appear in chase footage, so the water is patrolled space, not a safe lane.',
+      },
+      {
+        type: 'heading',
+        text: 'Source note',
+      },
+      {
+        type: 'paragraph',
+        text: 'Watercraft identifications follow the GTA Wiki Vehicles in GTA VI tracker, which only records vehicles physically visible in official content, cross-checked against Rockstar\'s own screenshots.',
+      },
+    ],
+    fields: {
+      focus: 'Boats, airboats, and personal watercraft',
+      bestRegions: 'Leonida Keys, Grassrivers, Vice City waterfront',
+      sources: 'Rockstar trailers and screenshots; GTA Wiki Vehicles in GTA VI',
+    },
+    related_slugs: ['gta-6-vehicles-list', 'leonida-keys', 'grassrivers', 'brian-heder'],
+  },
+  {
+    slug: 'gta-6-aircraft-helicopters-guide',
+    category: 'vehicles',
+    title: 'GTA 6 Aircraft & Helicopters: What Appears On Screen',
+    seo_title: 'GTA 6 Aircraft & Helicopters – Every Plane Seen in Official Media',
+    meta_description:
+      'GTA 6 aircraft and helicopters: every plane and rotorcraft physically seen in Rockstar\'s trailers and screenshots, from light planes at Leonida airports to city helicopters.',
+    excerpt:
+      'From airliners at Leonida\'s airports to helicopters over Vice City, here is every aircraft GTA VI\'s official material actually shows.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Port_Gellhorn_06.13ghhmb440r6e.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI screenshot of Port Gellhorn, a working coastal region with its own traffic and boat activity.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'GTA VI\'s confirmed aircraft presence is civilian and grounded: no fighter jets or cargo planes have been shown in gameplay footage, but the trailers and screenshots confirm a working airspace over Leonida.',
+      },
+      {
+        type: 'heading',
+        text: 'Aircraft seen in official media',
+      },
+      {
+        type: 'list',
+        items: [
+          'Light civilian planes at regional airfields, visible in trailer backgrounds.',
+          'Helicopters over Vice City, including police models in chase scenes.',
+          'The Buzzard, a returning GTA helicopter, recorded by the GTA Wiki tracker in official footage.',
+          'Commercial airliners parked at Leonida\'s airport in An Extended Look, including a 747-class widebody.',
+        ],
+      },
+      {
+        type: 'heading',
+        text: 'What this means for gameplay',
+      },
+      {
+        type: 'paragraph',
+        text: 'The civilian-first lineup matches the game\'s grounded tone: aircraft are transportation and spectacle, not weapons platforms. The airport scenes in An Extended Look confirm at least one major airport for the map, and helicopter presence over the city suggests aerial police pursuit will be part of high wanted levels, as in previous games.',
+      },
+      {
+        type: 'heading',
+        text: 'What is not confirmed',
+      },
+      {
+        type: 'paragraph',
+        text: 'The flyable aircraft list, any military vehicles, and all performance numbers remain unconfirmed. Rockstar has published no aircraft list, and this page will not fill the gap with leaked names.',
+      },
+    ],
+    fields: {
+      focus: 'Civilian aircraft and helicopters in official footage',
+      airports: 'At least one major airport confirmed via An Extended Look',
+      unconfirmed: 'Flyable aircraft list, military vehicles, and stats',
+    },
+    related_slugs: ['gta-6-vehicles-list', 'gta-6-map-overview', 'port-gellhorn', 'vice-city'],
   },
 
   // ============ LOCATIONS ============
   {
     slug: 'vice-city',
     category: 'locations',
-    title: 'Vice City',
-    seo_title: 'GTA 6 Vice City Map Guide – Districts, Landmarks & What\'s New',
+    title: 'Vice City in GTA 6: Districts, Landmarks & What Is New',
+    seo_title: 'GTA 6 Vice City – Map Guide to Districts, Landmarks & What\'s New',
     meta_description:
       'Vice City in GTA 6: a full map guide to the confirmed districts, the neon beachfront, downtown, and how this version differs from the 2002 original.',
     excerpt:
       'The crown jewel of Leonida. GTA VI\'s Vice City is a modern, dense, living version of Miami with distinct districts, beaches, and a nightlife strip that never sleeps.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Vice_City_14.0fu8u9jh5hkg7.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI screenshot of Vice City, the Miami-inspired metropolis at the center of Leonida.',
     body: [
       {
         type: 'paragraph',
@@ -504,12 +719,16 @@ export const seedEntries: SeedEntry[] = [
   {
     slug: 'leonida-keys',
     category: 'locations',
-    title: 'The Leonida Keys',
-    seo_title: 'GTA 6 Map Guide – The Leonida Keys, Islands & Coastal Regions',
+    title: 'The Leonida Keys: Islands, Bridges & Smuggling Coast',
+    seo_title: 'GTA 6 Leonida Keys – Islands, Bridges & Coastal Map Guide',
     meta_description:
-      'The Leonida Keys in GTA 6: the confirmed island chain inspired by the Florida Keys, with smuggling history, coastal gameplay, and wildlife.',
+      'The Leonida Keys in GTA 6: the confirmed island chain inspired by the Florida Keys, named on-screen in Trailer 2, with smuggling history, coastal gameplay, and wildlife.',
     excerpt:
-      'The island chain south of Vice City, inspired by the Florida Keys: a smuggling haven of boats, stilt houses, and shallow water.',
+      'The island chain south of Vice City, inspired by the Florida Keys: a smuggling haven of boats, stilt houses, and shallow water, named on-screen in Trailer 2.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Leonida_Keys_07.0z9tb69ssp4rq.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI screenshot of the Leonida Keys island chain and its bridge connections.',
     body: [
       {
         type: 'paragraph',
@@ -548,12 +767,16 @@ export const seedEntries: SeedEntry[] = [
   {
     slug: 'gta-6-map-overview',
     category: 'locations',
-    title: 'GTA 6 Map Overview',
-    seo_title: 'GTA 6 Map Overview – Regions, Cities & Confirmed Areas of Leonida',
+    title: 'GTA 6 Map Overview: Every Confirmed Region of Leonida',
+    seo_title: 'GTA 6 Map – Full Overview of Leonida\'s Confirmed Regions & Size',
     meta_description:
-      'Full GTA 6 map overview: every confirmed region of Leonida, from Vice City and the Keys to the wetlands, with what each region offers and how they connect.',
+      'Full GTA 6 map overview: every confirmed region of Leonida, from Vice City and the Keys to Grassrivers, Port Gellhorn, and Ambrosia, with what each region offers and how they connect.',
     excerpt:
-      'The state of Leonida is GTA VI\'s full playable map: Vice City, the Keys, wetlands, suburbs, and everything in between. Here is what is confirmed in each region.',
+      'The state of Leonida is GTA VI\'s full playable map: Vice City, the Keys, Grassrivers, Port Gellhorn, Ambrosia, and everything in between. Here is what is confirmed in each region.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Official_Cover_Art_landscape.12.uu2irr.2_a.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games cover artwork for Grand Theft Auto VI, spanning the state of Leonida from city to coast.',
     body: [
       {
         type: 'paragraph',
@@ -565,14 +788,27 @@ export const seedEntries: SeedEntry[] = [
       },
       {
         type: 'table',
-        headers: ['Region', 'Inspired by', 'What happens there'],
+        headers: ['Region', 'Confirmed by', 'Inspired by', 'What happens there'],
         rows: [
-          ['Vice City', 'Miami', 'Main story hub, nightlife, heists, high-rise verticality'],
-          ['The Leonida Keys', 'Florida Keys', 'Smuggling, boats, island missions'],
-          ['Wetlands / swamps', 'Everglades', 'Airboats, wildlife, hidden activity'],
-          ['Suburbs', 'South Florida suburbs', 'Safehouses, everyday life missions'],
-          ['Rural interior', 'Central Florida', 'Rural crime, hidden stashes'],
+          ['Vice City', 'All trailers and screenshots', 'Miami', 'Main story hub, nightlife, heists, high-rise verticality'],
+          ['The Leonida Keys', 'Trailer 2 on-screen geotag', 'Florida Keys', 'Smuggling, boats, island missions'],
+          ['Grassrivers', 'Trailer 2 on-screen geotag', 'The Everglades', 'Airboats, wetlands, wildlife, hidden activity'],
+          ['Port Gellhorn', 'Trailer 2 on-screen geotag', 'Florida Gulf coast towns', 'Working waterfront, Strip mall crime, trailer parks'],
+          ['Ambrosia', 'Trailer 2 on-screen geotag', 'Central Florida farm towns', 'Rural crime, agriculture, pickups and backroads'],
+          ['Suburbs and rural interior', 'Trailer footage', 'South and central Florida', 'Safehouses, everyday life, hidden stashes'],
         ],
+      },
+      {
+        type: 'paragraph',
+        text: 'The region names above are not fan guesses: Trailer 2 names Vice City, the Leonida Keys, Grassrivers, Port Gellhorn, and Ambrosia with on-screen location tags, the same way GTA V introduced Los Santos and Blaine County. Each confirmed region now has its own guide on this site.',
+      },
+      {
+        type: 'heading',
+        text: 'How big is the GTA 6 map?',
+      },
+      {
+        type: 'paragraph',
+        text: 'Rockstar has published no official map size, and no reliable measurement exists before the released game was comprehensively surveyed. Widely quoted claims that Leonida is "about twice the size of GTA V\'s map" are press and community estimates, not Rockstar statements, so this page treats the exact figure as unknown. What is verifiable: the confirmed regions span a major city, an island chain, wetlands, a Gulf-coast town, and farm country, which is a wider spread of distinct terrain than any previous GTA shipped with.',
       },
       {
         type: 'heading',
@@ -580,7 +816,7 @@ export const seedEntries: SeedEntry[] = [
       },
       {
         type: 'paragraph',
-        text: 'GTA V\'s map was a single large island with three mini-cities and a big rural interior. GTA VI\'s map is a coastal state: water shapes more of it, regions are more distinct, and the city itself is denser. The Keys and wetlands create variety GTA V never attempted, with genuinely different gameplay in each region rather than the same loop on different terrain.',
+        text: 'GTA V\'s map was a single large island with three mini-cities and a big rural interior. GTA VI\'s map is a coastal state: water shapes more of it, regions are more distinct, and the city itself is denser. The Keys, Grassrivers, and the working coast at Port Gellhorn create variety GTA V never attempted, with genuinely different gameplay in each region rather than the same loop on different terrain.',
       },
       {
         type: 'heading',
@@ -599,10 +835,183 @@ export const seedEntries: SeedEntry[] = [
     fields: {
       stateName: 'Leonida',
       realWorldBasis: 'Florida',
-      confirmedRegions: 'Vice City, The Leonida Keys, Wetlands, Suburbs, Rural interior',
-      largestRegion: 'Vice City',
+      confirmedRegions: 'Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia (Trailer 2 geotags)',
+      mapSize: 'Not officially published; size claims online are estimates',
     },
-    related_slugs: ['vice-city', 'leonida-keys', 'gta-6-animals-wildlife', 'gta-6-vs-gta-5'],
+    related_slugs: ['vice-city', 'leonida-keys', 'grassrivers', 'port-gellhorn', 'ambrosia'],
+  },
+  {
+    slug: 'grassrivers',
+    category: 'locations',
+    title: 'Grassrivers: GTA 6\'s Everglades Wetlands',
+    seo_title: 'GTA 6 Grassrivers – Everglades Wetlands Region Map Guide',
+    meta_description:
+      'Grassrivers is GTA 6\'s Everglades-inspired wetland region, named on-screen in Trailer 2. What confirms it, what lives there, and why airboats own this part of Leonida.',
+    excerpt:
+      'The Everglades of Leonida, named on-screen in Trailer 2: a wetland wilderness where airboats are the only sensible transport and the wildlife is part of the danger.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Grassrivers_07.0txitddjiq5o1.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI screenshot of the Grassrivers wetlands, the Everglades-inspired region of Leonida.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Grassrivers is GTA VI\'s Everglades. Trailer 2 names it with an on-screen location tag as Jason and Lucia travel through it, making it one of the five confirmed named regions of Leonida alongside Vice City, the Leonida Keys, Port Gellhorn, and Ambrosia.',
+      },
+      {
+        type: 'heading',
+        text: 'What Trailer 2 confirms about the region',
+      },
+      {
+        type: 'list',
+        items: [
+          'The name Grassrivers appears as an on-screen geotag while the couple moves through open wetland.',
+          'Airboats operate here, in line with every wetland scene Rockstar has shown since the first trailer.',
+          'The landscape is open marsh, sawgrass, and scattered tree islands, directly echoing the real Everglades.',
+          'Wildlife is part of the region\'s identity: Rockstar\'s screenshots and trailer footage show alligators and wetland birds in this part of the map.',
+        ],
+      },
+      {
+        type: 'heading',
+        text: 'Why the wetlands matter for gameplay',
+      },
+      {
+        type: 'paragraph',
+        text: 'A swamp the size of Grassrivers changes how chases and hiding work. Cars cannot cross open marsh, so an airboat becomes the getaway tool, and the GTA Wiki describes the region as the wetland heart of the state. Expect hidden stashes, back-channel routes, and the kind of criminal activity that prefers to stay out of Vice City\'s sightlines. The region also connects the animal-watching side of the game: the Everglades comparison makes alligators the series\' most dangerous local wildlife to date.',
+      },
+      {
+        type: 'quote',
+        text: 'Only in Leonida does the map put a swamp between you and the city.',
+        cite: 'EditSFieldAI region guide, based on Trailer 2 footage',
+      },
+      {
+        type: 'heading',
+        text: 'Source note',
+      },
+      {
+        type: 'paragraph',
+        text: 'The region name comes from Trailer 2\'s on-screen geotag, and the wetland descriptions come from Rockstar\'s own trailer footage and screenshots, cross-checked with the GTA Wiki Grand Theft Auto VI article.',
+      },
+    ],
+    fields: {
+      region: 'Grassrivers, central Leonida',
+      confirmedBy: 'Trailer 2 on-screen location tag',
+      inspiredBy: 'The Florida Everglades',
+      transport: 'Airboats and elevated roads',
+    },
+    related_slugs: ['gta-6-map-overview', 'gta-6-animals-wildlife', 'gta-6-boats-watercraft-guide', 'leonida-keys'],
+  },
+  {
+    slug: 'port-gellhorn',
+    category: 'locations',
+    title: 'Port Gellhorn: GTA 6\'s Working Coastal Town',
+    seo_title: 'GTA 6 Port Gellhorn – Coastal Town Map Guide & What Confirms It',
+    meta_description:
+      'Port Gellhorn is a confirmed GTA 6 region named on-screen in Trailer 2, inspired by Florida\'s Gulf coast towns. What the footage shows and what the town offers.',
+    excerpt:
+      'A faded Gulf-coast town of strip malls, trailer parks, and a working waterfront, named on-screen in Trailer 2 as one of Leonida\'s confirmed regions.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Port_Gellhorn_07.053ldlg0m.2r..jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI screenshot of Port Gellhorn, the working coastal town region of Leonida.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Port Gellhorn is one of the five regions Trailer 2 names with an on-screen geotag, placing it firmly on the GTA VI map alongside Vice City, the Keys, Grassrivers, and Ambrosia. It is the part of Leonida that looks nothing like the postcard: a working town with a port, wide roads, and the kind of inexpensive living that attracts people who do not want attention.',
+      },
+      {
+        type: 'heading',
+        text: 'What official footage confirms',
+      },
+      {
+        type: 'list',
+        items: [
+          'The name Port Gellhorn appears as an on-screen location tag in Trailer 2.',
+          'Rockstar\'s official screenshots show the town\'s strip malls, roadside businesses, and a local strip club, painted in faded coastal palettes.',
+          'Boats and a working waterfront appear in the region\'s scenes, consistent with its port name.',
+          'The architecture and mood echo small Florida Gulf coast towns more than Miami.',
+        ],
+      },
+      {
+        type: 'heading',
+        text: 'Why the town matters',
+      },
+      {
+        type: 'paragraph',
+        text: 'Every GTA map needs a middle distance between the glamour city and the swamp, and Port Gellhorn is GTA VI\'s. It gives the story room for crimes that do not fit Vice City\'s neon: smuggling through a real port, shakedowns in strip malls, and hiding in a town built for people passing through. The GTA Wiki lists it among the state\'s confirmed settlements, and Rockstar\'s screenshots treat it as a lived-in place rather than a backdrop.',
+      },
+      {
+        type: 'heading',
+        text: 'Source note',
+      },
+      {
+        type: 'paragraph',
+        text: 'Region name from Trailer 2\'s on-screen geotag; local detail from Rockstar\'s official screenshots, cross-checked with the GTA Wiki Grand Theft Auto VI article.',
+      },
+    ],
+    fields: {
+      region: 'Port Gellhorn, west Leonida coast',
+      confirmedBy: 'Trailer 2 on-screen location tag',
+      inspiredBy: 'Florida Gulf coast working towns',
+      landmarks: 'Waterfront port, strip malls, roadside businesses',
+    },
+    related_slugs: ['gta-6-map-overview', 'gta-6-aircraft-helicopters-guide', 'vice-city', 'ambrosia'],
+  },
+  {
+    slug: 'ambrosia',
+    category: 'locations',
+    title: 'Ambrosia: GTA 6\'s Rural Farm Country',
+    seo_title: 'GTA 6 Ambrosia – Rural Town & Farm Region Map Guide',
+    meta_description:
+      'Ambrosia is a confirmed GTA 6 region named on-screen in Trailer 2, inspired by central Florida\'s farm towns. What the footage shows and how the rural interior plays.',
+    excerpt:
+      'The agricultural heart of Leonida, named on-screen in Trailer 2: farm equipment, pickup trucks, and the wide-open interior that keeps the map honest.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Ambrosia_06.0j9c7-8nfb_xf.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI screenshot of Ambrosia, the rural farm region of Leonida.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Ambrosia is GTA VI\'s rural interior. Trailer 2 names it with an on-screen geotag, and Rockstar\'s screenshots fill it with the machinery of Florida agriculture: fields, storage, work trucks, and the small-town strip along the highway.',
+      },
+      {
+        type: 'heading',
+        text: 'What official footage confirms',
+      },
+      {
+        type: 'list',
+        items: [
+          'The name Ambrosia appears as an on-screen location tag in Trailer 2.',
+          'Official screenshots show farmland, agricultural buildings, and pickup-heavy traffic.',
+          'The landscape is flat, hot, and open, echoing central Florida\'s farm belt.',
+          'Roads here connect the interior to the coast and to Vice City, making Ambrosia a corridor region on cross-state drives.',
+        ],
+      },
+      {
+        type: 'heading',
+        text: 'How the rural interior plays',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ambrosia is where GTA VI stores its distance. Vice City is dense and watched; the farms are empty and quiet, which cuts both ways for criminals. Expect the region to hold the map\'s hidden activities: remote stash points, vehicle theft with no witnesses, and the slow roads that make a dirty pickup the least conspicuous car in the state. Together with Grassrivers and Port Gellhorn, it keeps the rural, small-town half of the Florida fantasy intact next to the city.',
+      },
+      {
+        type: 'heading',
+        text: 'Source note',
+      },
+      {
+        type: 'paragraph',
+        text: 'Region name from Trailer 2\'s on-screen geotag; local detail from Rockstar\'s official screenshots, cross-checked with the GTA Wiki Grand Theft Auto VI article.',
+      },
+    ],
+    fields: {
+      region: 'Ambrosia, central Leonida',
+      confirmedBy: 'Trailer 2 on-screen location tag',
+      inspiredBy: 'Central Florida farm towns',
+      transport: 'Pickups and highway corridors',
+    },
+    related_slugs: ['gta-6-map-overview', 'port-gellhorn', 'grassrivers', 'gta-6-vehicles-list'],
   },
 
   // ============ GUIDES ============
