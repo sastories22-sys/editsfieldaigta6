@@ -11,7 +11,49 @@ import type { BodyBlock } from '@/data/seed';
 import { fetchEntry, fetchRelated, type DbEntry } from '@/lib/supabase';
 import { useSeo } from '@/App';
 
-function BodyBlockView({ block }: { block: BodyBlock }) {
+const topicImages: Array<{ keywords: string[]; url: string }> = [
+  {
+    keywords: ['grassrivers', 'airboat', 'swamp', 'wetland'],
+    url: 'https://www.rockstargames.com/VI/_next/static/media/Grassrivers_07.0txitddjiq5o1.jpg?akim=1&imdensity=1&imwidth=3840',
+  },
+  {
+    keywords: ['leonida keys', 'keys', 'boat', 'watercraft', 'kayak'],
+    url: 'https://www.rockstargames.com/VI/_next/static/media/Leonida_Keys_07.0z9tb69ssp4rq.jpg?akim=1&imdensity=1&imwidth=3840',
+  },
+  {
+    keywords: ['port gellhorn', 'coastal', 'port'],
+    url: 'https://www.rockstargames.com/VI/_next/static/media/Port_Gellhorn_07.053ldlg0m.2r..jpg?akim=1&imdensity=1&imwidth=3840',
+  },
+  {
+    keywords: ['ambrosia', 'farm', 'rural', 'pickup'],
+    url: 'https://www.rockstargames.com/VI/_next/static/media/Ambrosia_06.0j9c7-8nfb_xf.jpg?akim=1&imdensity=1&imwidth=3840',
+  },
+  {
+    keywords: ['vice city', 'sports convertible', 'lowrider', 'motorcycle'],
+    url: 'https://www.rockstargames.com/VI/_next/static/media/Vice_City_14.0fu8u9jh5hkg7.jpg?akim=1&imdensity=1&imwidth=3840',
+  },
+  {
+    keywords: ['police', 'rescue', 'aircraft', 'helicopter', 'airport'],
+    url: 'https://www.rockstargames.com/VI/_next/static/media/GTAVI_An_Extended_Look_poster.0ijbsha5fo1te.jpg?akim=1&imdensity=1&imwidth=3840',
+  },
+];
+
+function imageForTopic(text: string, fallback?: string | null) {
+  const normalized = text.toLowerCase();
+  return topicImages.find(({ keywords }) => keywords.some((keyword) => normalized.includes(keyword)))?.url ?? fallback;
+}
+
+function BodyBlockView({
+  block,
+  imageUrl,
+  imageAlt,
+}: {
+  block: BodyBlock;
+  imageUrl?: string | null;
+  imageAlt: string;
+}) {
+  const itemImageAlt = `Related artwork for ${imageAlt}`;
+
   switch (block.type) {
     case 'paragraph':
       return <p className="leading-relaxed text-sand-300">{block.text}</p>;
@@ -21,10 +63,28 @@ function BodyBlockView({ block }: { block: BodyBlock }) {
       );
     case 'list':
       return (
-        <ul className="list-disc space-y-2 pl-5 text-sand-300">
-          {block.items.map((item, i) => (
-            <li key={i} className="leading-relaxed">{item}</li>
-          ))}
+        <ul className="space-y-3 text-sand-300">
+          {block.items.map((item, i) => {
+            const itemImageUrl = imageForTopic(item, imageUrl);
+            return (
+            <li
+              key={i}
+              className="flex items-start gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-3 py-3 leading-relaxed"
+            >
+              {itemImageUrl ? (
+                <img
+                  src={itemImageUrl}
+                  alt={itemImageAlt}
+                  loading="lazy"
+                  className="mt-0.5 h-12 w-16 shrink-0 rounded-lg object-cover"
+                />
+              ) : (
+                <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-miami-400" />
+              )}
+              <span>{item}</span>
+            </li>
+            );
+          })}
         </ul>
       );
     case 'quote':
@@ -54,7 +114,19 @@ function BodyBlockView({ block }: { block: BodyBlock }) {
                 <tr key={ri}>
                   {row.map((cell, ci) => (
                     <td key={ci} className="px-4 py-3 text-sand-300">
-                      {cell}
+                      {ci === 0 && imageForTopic(cell, imageUrl) ? (
+                        <span className="flex min-w-44 items-center gap-3">
+                          <img
+                            src={imageForTopic(cell, imageUrl)}
+                            alt={itemImageAlt}
+                            loading="lazy"
+                            className="h-10 w-14 shrink-0 rounded-md object-cover"
+                          />
+                          <span>{cell}</span>
+                        </span>
+                      ) : (
+                        cell
+                      )}
                     </td>
                   ))}
                 </tr>
@@ -195,7 +267,12 @@ export default function EntryPage() {
 
             <div className="mt-8 space-y-5">
               {body.map((block, i) => (
-                <BodyBlockView key={i} block={block} />
+                <BodyBlockView
+                  key={i}
+                  block={block}
+                  imageUrl={entry.image_url}
+                  imageAlt={entry.image_alt || entry.title}
+                />
               ))}
             </div>
 
