@@ -474,11 +474,11 @@ VALUES
   'GTA 6 Beginner''s Guide',
   'GTA 6 Beginner''s Guide – How to Play, First Steps & Tips',
   'How to play GTA 6: a beginner''s guide covering the first hours, the two-protagonist system, money, wanted levels, and the mistakes new players should avoid.',
-  'Everything a new player needs for the first hours in Leonida: how the two protagonists work, how to make money early, and what to do first.',
-  null,
-  null,
-  '[{"type":"paragraph","text":"GTA VI is the biggest Grand Theft Auto yet, and the first hours can be overwhelming. This guide covers what actually matters when you start: how the two-protagonist system works, where to focus early, and the habits that pay off for the rest of the game. It will be updated as the community learns more after launch."},{"type":"heading","text":"Understanding the two protagonists"},{"type":"paragraph","text":"You play as both Lucia and Jason. Unlike GTA V''s three-character system with free switching at almost any time, GTA VI focuses switching at set points within missions. Pay attention to which character you control during a mission''s setup versus its payoff: the game is designed so each character has moments where they lead."},{"type":"heading","text":"What to do first"},{"type":"list","items":["Follow the main story until you unlock the full map; Leonida reveals itself gradually.","Learn the water: unlike previous GTAs, boats and coastal travel are core, not optional.","Save your money early. The story will present opportunities, and GTA economy punishes spending before you understand what generates income.","Explore on foot in Vice City. The city is denser than any previous GTA and rewards walking through it."]},{"type":"heading","text":"Mistakes to avoid"},{"type":"list","items":["Ignoring side characters early. Confirmed characters like Cal Hampton and Brian Heder plug you into the systems you will need later.","Treating boats as a novelty. If the Keys matter to the story, water handling is a core skill.","Missing wanted level logic. The modern GTA wanted system punishes attention from witnesses; Vice City''s crowds and traffic make stealth harder than in empty deserts."]},{"type":"heading","text":"A word on cheats"},{"type":"paragraph","text":"Cheats have been part of every GTA, and GTA VI will be no different. Our cheats database will catalog confirmed codes and their effects after launch. Until then, treat any claimed code list online with skepticism: Rockstar has not published the full list."}]'::jsonb,
-  '{"difficulty":"Beginner","topics":"Protagonists, money, exploration, wanted levels","lastUpdated":"Will be updated after launch"}'::jsonb,
+  'A post-launch GTA 6 starter guide: the two protagonists, early exploration, money habits, wanted levels, cheats, and the first mistakes to avoid.',
+  'https://www.rockstargames.com/VI/_next/static/media/GTAVI_Trailer2_poster.0cosv-uzbpt91.jpg?akim=1&imdensity=1&imwidth=3840',
+  'Official Rockstar Games Trailer 2 artwork showing Jason and Lucia in the GTA VI world.',
+  '[{"type":"paragraph","text":"GTA VI starts with two playable protagonists, a dense Vice City, and a state built around roads, wetlands, and water. This post-launch guide focuses on practical first steps that are supported by the released game and reputable testing, while marking any strategy as advice rather than a guaranteed mechanic."},{"type":"heading","text":"Understanding the two protagonists"},{"type":"paragraph","text":"Lucia and Jason share the campaign, but they are not interchangeable in every moment. Follow the active character''s objectives, learn when a mission allows a switch, and do not assume a trailer scene proves that free switching is available everywhere."},{"type":"heading","text":"What to do first"},{"type":"list","items":["Finish the opening story beats before judging the whole map; new regions and systems are introduced through progression.","Practice driving on both paved roads and wetland routes. Grassrivers and the Leonida Keys reward different vehicle choices.","Keep a cash buffer instead of buying every expensive vehicle immediately. Mission income and challenge rewards become clearer as you play.","Explore Vice City on foot after missions. Shops, characters, and street details are easier to notice away from a fast car."]},{"type":"heading","text":"Mistakes to avoid"},{"type":"list","items":["Spending every dollar on cosmetics before you understand the economy and challenge unlocks.","Treating boats as a novelty. The Keys and Grassrivers make water handling part of normal travel.","Assuming a wanted-level reduction cheat exists. IGN''s current cheats guide reports no lower-wanted-level code in GTA VI.","Using cheat inputs on a save you care about before checking their achievement and saving consequences."]},{"type":"heading","text":"A word on cheats"},{"type":"paragraph","text":"Cheats are now discoverable in the released game, but access is gated. IGN and PC Gamer report that the main story must be completed before the cheats list becomes available, with individual commands then unlocked through challenges. See the cheats database for the current cross-reported inputs and their evidence level."}]'::jsonb,
+  '{"difficulty":"Beginner","topics":"Protagonists, money, exploration, wanted levels","lastUpdated":"Checked against post-launch IGN and PC Gamer guides, November 30, 2026"}'::jsonb,
   ARRAY['gta-6-cheats-database','gta-6-missions-list','gta-6-map-overview','gta-6-car-classes-guide']::text[],
   'published',
   '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
@@ -492,10 +492,10 @@ VALUES
   'How to Make Money in GTA 6',
   'GTA 6 Money Guide – How to Earn Cash Fast in Vice City',
   'How to make money in GTA 6: confirmed income sources, heist planning, business ownership, and money management tips for Jason and Lucia''s Leonida.',
-  'A practical guide to earning and keeping money in GTA VI: what the trailers confirm about the economy and what GTA V teaches us about building wealth.',
-  null,
-  null,
-  '[{"type":"paragraph","text":"Money drives the GTA VI story: Jason and Lucia want the easy life, and the easy life costs. This guide covers what we know from official material about how money works and applies the lessons GTA V taught about building wealth without breaking the story''s pacing."},{"type":"heading","text":"Confirmed income sources"},{"type":"list","items":["Story missions and heists: the primary income in every GTA, and GTA VI''s two-protagonist heists are the centerpiece.","Criminal opportunities from characters like Raul Bautista: bigger risk, bigger reward.","The music business around Dre''Quan and Only Raw Records suggests legitimate business income is part of the economy."]},{"type":"heading","text":"Lessons from GTA V that will apply"},{"type":"list","items":["Property and business purchases pay back over time; buy early once available.","Stock market style mechanics (GTA V''s LCN) reward story-driven investing; expect a Vice City equivalent.","Money spent on safehouses and vehicles is never wasted if it unlocks mission opportunities or escape routes."]},{"type":"heading","text":"What to avoid"},{"type":"paragraph","text":"GTA V taught that early spending on flashy cars is a trap: the best vehicles come later and cost more. GTA VI''s vehicle customization makes this worse (better?), because a customized car is an investment you will want to protect. Expect insurance and tracking mechanics, and drive accordingly."}]'::jsonb,
+  'A practical post-launch GTA 6 money guide: story rewards, challenge unlocks, spending priorities, and why unverified money glitches are a bad bet.',
+  'https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_01.0naeahss9-1x6.jpg?akim=1&imdensity=1&imwidth=3840',
+  'Official Rockstar Games GTA VI artwork showing Jason and Lucia together during their criminal partnership.',
+  '[{"type":"paragraph","text":"Money in GTA VI has two jobs: fund the life Jason and Lucia are trying to build, and unlock the activities that make the world larger. This guide separates released-game observations from lessons borrowed from GTA V, so a familiar system is never presented as a confirmed GTA VI rule."},{"type":"heading","text":"Reliable ways to build cash"},{"type":"list","items":["Complete story missions before chasing a quick-money shortcut. Mission rewards are the safest early income because they also unlock systems and locations.","Check the Progress menu for challenges and collectibles. IGN''s cheats guide confirms that several cheat commands are unlocked through completed challenges, making the menu useful even when you are not hunting codes.","Keep separate budgets for vehicles, weapons, and activities. A flashy purchase can block access to a useful upgrade if you spend before the next story beat.","Treat guides promising guaranteed money glitches as temporary reports, not a stable money method. Rockstar can patch exploits and many viral lists recycle GTA V advice."]},{"type":"heading","text":"What is still a comparison, not a promise"},{"type":"list","items":["GTA V''s property income and stock-market strategy cannot be assumed to work identically in GTA VI.","A business shown in a trailer is not proof that players can buy or manage it.","Insurance, tracking, vehicle storage, and resale rules should be checked in the released game rather than copied from GTA V."]},{"type":"heading","text":"What to avoid"},{"type":"paragraph","text":"The safest rule is simple: spend on progress before status. Buy or upgrade something when the game shows its practical value, and keep a backup vehicle and cash reserve for missions that move you between Vice City, the Keys, and the rural regions."}]'::jsonb,
   '{"difficulty":"Beginner to intermediate","topics":"Income, heists, businesses, spending"}'::jsonb,
   ARRAY['gta-6-beginners-guide','gta-6-missions-list','gta-6-vehicles-list','gta-6-properties-shops']::text[],
   'published',
@@ -505,21 +505,93 @@ VALUES
   now()
 ),
 (
-  'gta-6-cheats-database',
-  'cheats',
-  'GTA 6 Cheats & Codes Database',
-  'GTA 6 Cheats & Codes – Full Database (Confirmed & Verified Only)',
-  'GTA 6 cheats and codes database. Only codes confirmed by Rockstar or verified after launch, no fabricated lists, with platform instructions and what each code does.',
-  'A deliberately honest cheats database: nothing fabricated, only codes that Rockstar confirms or that get verified after launch, with full platform instructions.',
-  null,
-  null,
-  '[{"type":"paragraph","text":"The internet is full of fake GTA 6 cheat codes published for clicks. This database takes the opposite approach: it lists nothing until it can be verified. Before launch, this page explains how GTA cheats have worked historically, what Rockstar has said, and how to spot fake code lists. After launch, it will catalog verified codes with exact inputs for each platform."},{"type":"heading","text":"How GTA cheats have worked"},{"type":"table","headers":["Platform","Input method","Notes"],"rows":[["PlayStation / Xbox","Button combinations entered during gameplay","GTA V used sequences like triangle-circle-triangle for weapons"],["PC","Phone contacts or typed codes","GTA V PC replaced typed codes with the in-game phone"],["All","Cheat effects disable achievements for that session","Expect the same policy in GTA VI"]]},{"type":"heading","text":"What Rockstar has confirmed"},{"type":"paragraph","text":"Rockstar has not published the GTA VI cheat list. Any site claiming a full code list before launch is fabricating. When codes are confirmed, this page will list them with exact inputs, effects, and any confirmed restrictions, and each entry will note how it was verified."},{"type":"heading","text":"How to spot a fake code list"},{"type":"list","items":["Full lists published before the game ships.","Codes that \"work on all platforms\" with no platform-specific input method.","No distinction between effects shown in trailers and claimed effects.","Sites that never update their lists after launch."]}]'::jsonb,
-  '{"status":"Awaiting verified codes","platforms":"PlayStation 5, Xbox Series X|S, PC","policy":"Verified codes only, no fabrications"}'::jsonb,
-  ARRAY['gta-6-beginners-guide','gta-6-gameplay-mechanics','gta-6-official-updates','gta-6-money-guide']::text[],
+  'gta-6-wanted-levels-guide',
+  'guides',
+  'GTA 6 Wanted Levels: Police, Six Stars & How to Escape',
+  'GTA 6 Wanted Levels Guide – Six Stars, Police & Escapes',
+  'GTA 6 wanted levels explained: how the six-star police response works, what changes during a chase, and the escape habits that help in Vice City and Leonida.',
+  'A post-launch guide to GTA VI''s wanted system, from the returning six-star ceiling to police pressure in crowded Vice City and open Leonida.',
+  'https://www.rockstargames.com/VI/_next/static/media/GTAVI_An_Extended_Look_poster.0ijbsha5fo1te.jpg?akim=1&imdensity=1&imwidth=3840',
+  'Official Rockstar Games An Extended Look poster showing the police pressure and criminal world of GTA VI.',
+  '[{"type":"paragraph","text":"GTA VI brings back a six-star wanted system, according to IGN''s post-launch guide, so the largest police response is not limited to the five-star ceiling used by GTA V. The practical challenge is not just losing the stars: it is breaking line of sight, leaving the search area, and choosing the right terrain for the escape."},{"type":"heading","text":"What is confirmed"},{"type":"list","items":["Six stars are back in GTA VI, with the highest response reserved for the most extreme crimes and sustained police pressure.","Vice City''s traffic and crowds make witnesses and blocked routes more important than on GTA V''s open desert roads.","Water and wetlands create escape options, but they are not automatically safe. Boats, bridges, and open marsh each expose you in a different way.","IGN reports that GTA VI has no lower-wanted-level cheat, so players should learn the normal escape loop instead of relying on a code."]},{"type":"heading","text":"A reliable escape routine"},{"type":"list","items":["Break the first line of sight before changing vehicles. A new car does not help if the search already tracks your position.","Use alleys, parking structures, bridges, and service roads to create distance from patrol routes.","Switch from road to water only when the route is clear. A boat is useful in the Keys, but an exposed shoreline can make you an easy target.","Do not return to the crime scene immediately after the stars disappear. The search system and witnesses can punish a careless re-entry."]},{"type":"heading","text":"Source and certainty"},{"type":"paragraph","text":"Six-star behavior and the absence of a lower-wanted-level cheat are cross-checked against IGN''s GTA 6 guides. Exact spawn rules and every police unit should be treated as released-game mechanics, not assumptions from GTA V."}]'::jsonb,
+  '{"difficulty":"Beginner to intermediate","confirmed":"Six-star wanted system; no lower-wanted-level cheat reported by IGN","source":"IGN GTA 6 guides, checked November 2026"}'::jsonb,
+  ARRAY['gta-6-beginners-guide','gta-6-cheats-database','gta-6-map-overview','gta-6-vehicles-list']::text[],
   'published',
   '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
   false,
   28,
+  now()
+),
+(
+  'gta-6-first-person-camera-guide',
+  'guides',
+  'GTA 6 First-Person Camera: How the Hidden View Works',
+  'GTA 6 First-Person Mode – How to Activate the Camera View',
+  'How to use the GTA 6 first-person camera view: the controller setting, in-car activation steps, limitations, and the save-reload behavior reported by PC Gamer.',
+  'A tested first-person camera guide for GTA VI, including the controller setting, the in-car shortcut, and why this is not a normal free-roam camera mode.',
+  'https://www.rockstargames.com/VI/_next/static/media/Vice_City_14.0fu8u9jh5hkg7.jpg?akim=1&imdensity=1&imwidth=3840',
+  'Official Rockstar Games GTA VI screenshot of Vice City streets, viewed here as the setting for the first-person camera guide.',
+  '[{"type":"paragraph","text":"GTA VI has a first-person view that is easy to miss because it is not presented as a standard camera toggle. PC Gamer reports that the view can be activated from the controller settings and then triggered while Jason or Lucia is inside a car."},{"type":"heading","text":"How to activate the view"},{"type":"list","items":["Open Controller Settings and change the touch-pad or Select button assignment to Camera 2 / 2.","Enter a vehicle and bring up the in-game phone with the D-pad.","Press Circle on PlayStation or B on Xbox, then quickly press the assigned Select button.","To leave the view, reload the current save. PC Gamer reports that this returns the game to third-person."]},{"type":"heading","text":"What this guide does not promise"},{"type":"paragraph","text":"This is a camera discovery reported and tested by PC Gamer, not a Rockstar-published accessibility feature. The input can be timing-sensitive, the setting changes a controller assignment, and the method may change in a patch. Save before experimenting if you do not want to repeat a section."},{"type":"heading","text":"Best uses"},{"type":"list","items":["Inspecting vehicle interiors and the detail of Vice City traffic.","Recording cinematic driving clips without third-party camera tools.","Comparing the driver perspective between city streets, Keys bridges, and rural roads."]}]'::jsonb,
+  '{"difficulty":"Beginner","method":"Controller setting plus in-car shortcut","status":"Reported and tested by PC Gamer","source":"PC Gamer, GTA 6 first-person guide"}'::jsonb,
+  ARRAY['gta-6-beginners-guide','gta-6-vehicles-list','vice-city','gta-6-map-overview']::text[],
+  'published',
+  '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
+  false,
+  29,
+  now()
+),
+(
+  'gta-6-cheats-database',
+  'cheats',
+  'GTA 6 Cheats & Codes Database',
+  'GTA 6 Cheats & Codes – Full Database with D-Pad Inputs',
+  'GTA 6 cheats database with post-launch verified inputs: how to unlock all 61 cheats, phone and bumper activation steps, and every cross-reported D-pad code for PS5 and Xbox.',
+  'A post-launch cheats database built on cross-reported sources: the story-mission unlock gate, 61 cheat categories, verified D-pad inputs, and honest labels where guides disagree.',
+  'https://www.rockstargames.com/VI/_next/static/media/GTAVI_Launch_Trailer_poster.0_q-sdrgufc.s.jpg?akim=1&imdensity=1&imwidth=3840',
+  'Official Rockstar Games launch trailer artwork for GTA VI, used for the cheats and codes database.',
+  '[{"type":"paragraph","text":"GTA VI cheats work differently from any earlier GTA: they are not typed or dialed in from the start. IGN and PC Gamer report that the cheat menu only appears after the story is finished, and each command is then unlocked through its own challenge. This page tracks what reputable guides agree on, and labels every input that is still reported by a single source."},{"type":"heading","text":"How cheats unlock in GTA VI"},{"type":"list","items":["Complete all 91 story missions first. IGN and PC Gamer confirm the Progress menu only reveals the cheat list after the credits.","A few cheats unlock at the credits, then each remaining command needs its own challenge, for example finishing a shooting-range challenge for infinite ammo or surviving a long freefall for no fall damage.","There is no invincibility cheat and no lower-wanted-level cheat in the current post-launch list reported by IGN."]},{"type":"heading","text":"How to activate a cheat"},{"type":"list","items":["Press D-pad Up to bring out the in-game phone.","Hold LB and RB on Xbox, or L1 and R1 on PlayStation 5, while the phone is open.","Enter the D-pad sequence for the cheat you unlocked, then close the phone. Inputs are identical on PS5 and Xbox."]},{"type":"heading","text":"Cheat categories reported after launch"},{"type":"table","headers":["Category","Cheat count","Examples"],"rows":[["Player","10","Drunk mode, unlimited focus, $250,000 cash drop"],["Combat","11","Explosive weapons, no reload, body armor"],["Vehicle spawn","21","Sports cars, lowriders, motorcycles, boats"],["Environment","3","Cycle weather, move time forward, pause time"],["Screen filter","16","Color and visual filters for screenshots and clips"]]},{"type":"heading","text":"Cross-reported D-pad inputs"},{"type":"paragraph","text":"These sequences are reported identically by PC Gamer and GamesRadar+ after launch. U = D-pad Up, D = D-pad Down, L = D-pad Left, R = D-pad Right."},{"type":"table","headers":["Cheat","D-pad sequence (Xbox)","Notes"],"rows":[["$250,000","U, R, D, L, U, L, D, R","PC Gamer and GamesRadar+ agree; unlock requirements differ between guides"],["Drunk","U, L, R, U, U, L, R, U, L, R","Reported after spending $2,500 on alcohol in-game"],["Raise wanted level","L, D, R, D, U, R, U","No lowering cheat exists, use this one deliberately"],["Unlimited focus","D, U, U, D, U, D, U, D, U, R","Ability-focus cheat from the combat category"],["Cycle weather","D, R, U, D, R, U, R","Some guides list a different sequence; treat as reported"],["Parachute","R, U, L, U, R, U, L, U, R","Unlocked after 50 skydives or base jumps"],["Body armor","D, U, L, U, U, U, U, U, D, D","GamesRadar+ version; other guides list five Up presses"],["No fall damage","D, U, U, U, U, U, U, U, D","Unlocked by surviving 40-foot freefalls"],["No reload / infinite ammo","D, U, R, D, L, L, U, D, D, U","Unlocked with shooting-range challenges"],["All explosive weapons","R, U, L, U, R, U, L, U, L","Unlocked by throwing 100 grenades"]]},{"type":"heading","text":"Where guides still disagree"},{"type":"list","items":["Body armor: four versus five Up presses, depending on the source.","Cycle weather and infinite ammo: sequences differ between GamesRadar+ and other guides.","The $250,000 cheat unlock: IGN describes finishing the story, while Shacknews ties it to fencing $250,000 in stolen goods.","Videotape and Dark Mirror filters: reported by GamesRadar+ but not yet confirmed by a second outlet.","Rockstar has not published an official cheat list, so every entry above is a press report, not developer documentation."]},{"type":"heading","text":"Sources"},{"type":"paragraph","text":"IGN GTA 6 cheats wiki, GamesRadar+ GTA 6 cheats guide, PC Gamer GTA 6 coverage, and G2A cheat reporting, all checked November 30, 2026. Inputs may be adjusted in patches; this page labels single-source codes rather than presenting them as official."}]'::jsonb,
+  '{"status":"Post-launch, cross-reported inputs with conflict notes","platforms":"PlayStation 5, Xbox Series X|S","unlock":"Complete all 91 story missions, then per-cheat challenges","policy":"No fabricated codes, conflicts labeled honestly"}'::jsonb,
+  ARRAY['gta-6-how-to-unlock-cheats','gta-6-beginners-guide','gta-6-money-guide','gta-6-wanted-levels-guide']::text[],
+  'published',
+  '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
+  false,
+  30,
+  now()
+),
+(
+  'gta-6-how-to-unlock-cheats',
+  'cheats',
+  'How to Unlock Cheats in GTA 6',
+  'How to Unlock Cheats in GTA 6 – Story Gate & Challenges',
+  'How to unlock cheats in GTA 6: finish all 91 story missions, open the Progress menu, complete per-cheat challenges, and activate codes with the phone and bumpers.',
+  'The post-launch guide to unlocking GTA VI cheats: the 91-mission story gate, the challenge requirements for popular codes, and the exact activation steps.',
+  'https://www.rockstargames.com/VI/_next/static/media/GTAVI_Trailer2_poster.0cosv-uzbpt91.jpg?akim=1&imdensity=1&imwidth=3840',
+  'Official Rockstar Games Trailer 2 artwork for GTA VI, used for the cheat unlocking guide.',
+  '[{"type":"paragraph","text":"GTA VI gates its cheats behind the story. According to IGN and PC Gamer, the cheats list appears in the Progress menu only after all 91 main missions are complete, so a fresh save cannot use any code until the credits roll."},{"type":"heading","text":"Step by step"},{"type":"list","items":["Finish the main story. All 91 missions must be complete before the cheat list appears.","Open the Progress menu from pause. The cheats section is listed there once unlocked.","Read each cheat requirement. A few unlock automatically at the credits, most need a challenge.","Complete the challenge, then activate the cheat with the phone and bumper-hold method from the cheats database."]},{"type":"heading","text":"Challenge requirements reported so far"},{"type":"table","headers":["Cheat","Reported unlock challenge"],"rows":[["$250,000","Finish the main story (IGN); Shacknews reports fencing $250,000 in stolen goods"],["Drunk","Spend $2,500 on alcohol in-game"],["Parachute","Complete 50 skydives or base jumps from at least 300 feet"],["Body armor","Complete 100 workouts"],["No fall damage","Survive 40-foot freefalls, 20 times"],["No reload / infinite ammo","Earn 25 gold medals at shooting ranges"],["All explosive weapons","Throw 100 grenades"],["Move time forward","Collect 10 watches"],["Pause time","Collect 20 watches"],["Cycle weather","Reveal the entire map"]]},{"type":"heading","text":"Why Rockstar gates cheats"},{"type":"paragraph","text":"This is the first GTA where cheats are earned instead of typed. The design keeps early-game progression honest and ties every code to a tested skill or collectible hunt. Treat single-source challenge numbers as press reports until Rockstar documents them."}]'::jsonb,
+  '{"gate":"All 91 story missions","activation":"Phone plus LB+RB / L1+R1, then D-pad sequence","status":"Post-launch reports from IGN, PC Gamer, GamesRadar+"}'::jsonb,
+  ARRAY['gta-6-cheats-database','gta-6-beginners-guide','gta-6-money-guide','gta-6-missions-list']::text[],
+  'published',
+  '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
+  false,
+  31,
+  now()
+),
+(
+  'gta-6-money-methods-guide',
+  'cheats',
+  'GTA 6 Money Methods: Fast Cash Without Fake Glitches',
+  'GTA 6 Money Methods – Fast Cash, the $250,000 Cheat & Safe Income',
+  'GTA 6 money methods compared: the $250,000 cheat, the reported infinite-money loop, story rewards, and why viral glitch lists are not a reliable income plan.',
+  'A honest GTA VI money guide: verified fast-cash options including the $250,000 cheat, the reported infinite-money method, and the income sources that cannot be patched away.',
+  'https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_01.0naeahss9-1x6.jpg?akim=1&imdensity=1&imwidth=3840',
+  'Official Rockstar Games GTA VI artwork of Jason and Lucia, used for the money methods guide.',
+  '[{"type":"paragraph","text":"Every GTA launch produces a wave of fake money glitches. GTA VI is no different, but the released game gives players two genuinely fast options and several steady ones. This page ranks them by reliability and says exactly where each one comes from."},{"type":"heading","text":"The $250,000 cheat"},{"type":"paragraph","text":"Once cheats are unlocked, the $250,000 code drops cash instantly. PC Gamer and GamesRadar+ report the same D-pad sequence: Up, Right, Down, Left, Up, Left, Down, Right. Unlock requirements differ between guides, so check the cheats database before grinding for it."},{"type":"heading","text":"The reported infinite-money method"},{"type":"paragraph","text":"PC Gamer reports an in-game method worth roughly $50,000 every 15 minutes. Treat it as a temporary report: Rockstar can rebalance income in a patch, and a page that promises a permanent glitch is guessing."},{"type":"heading","text":"Steady income that cannot be patched away"},{"type":"list","items":["Story mission rewards, which also unlock regions, vehicles, and cheats.","Challenge and collectible payouts tracked in the Progress menu.","Activity and event earnings around Vice City and the Keys."]},{"type":"heading","text":"Spending rules that protect your money"},{"type":"list","items":["Buy for progress before status: weapons, vehicles suited to missions, then cosmetics.","Keep a cash reserve for the next story beat instead of spending to zero.","Do not trust any third-party money generator; GTA VI has no PC version and no external currency tools."]}]'::jsonb,
+  '{"fastCash":"$250,000 cheat plus the reported infinite-money loop","steadyIncome":"Story rewards, challenges, activities","platforms":"PlayStation 5, Xbox Series X|S"}'::jsonb,
+  ARRAY['gta-6-money-guide','gta-6-cheats-database','gta-6-how-to-unlock-cheats','gta-6-properties-shops']::text[],
+  'published',
+  '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
+  false,
+  32,
   now()
 ),
 (
@@ -537,7 +609,7 @@ VALUES
   'published',
   '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
   false,
-  29,
+  33,
   now()
 ),
 (
@@ -555,7 +627,7 @@ VALUES
   'published',
   '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
   false,
-  30,
+  34,
   now()
 ),
 (
@@ -573,7 +645,7 @@ VALUES
   'published',
   '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
   false,
-  31,
+  35,
   now()
 ),
 (
@@ -591,7 +663,7 @@ VALUES
   'published',
   '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
   false,
-  32,
+  36,
   now()
 ),
 (
@@ -609,7 +681,7 @@ VALUES
   'published',
   '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
   false,
-  33,
+  37,
   now()
 ),
 (
@@ -627,7 +699,7 @@ VALUES
   'published',
   '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
   false,
-  34,
+  38,
   now()
 ),
 (
@@ -645,7 +717,7 @@ VALUES
   'published',
   '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
   false,
-  35,
+  39,
   now()
 ),
 (
@@ -663,7 +735,7 @@ VALUES
   'published',
   '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
   false,
-  36,
+  40,
   now()
 ),
 (
@@ -681,7 +753,7 @@ VALUES
   'published',
   '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
   false,
-  37,
+  41,
   now()
 )
 ON CONFLICT (slug) DO NOTHING;
