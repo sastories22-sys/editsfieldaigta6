@@ -1602,11 +1602,15 @@ export const seedEntries: SeedEntry[] = [
     meta_description:
       'GTA 6 gameplay mechanics explained: combat and cover, stealth and witnesses, driving and boat handling, wanted levels, and everything confirmed about how GTA VI plays.',
     excerpt:
-      'How GTA VI actually plays: what official material confirms about combat, stealth, driving, the wanted system, and the physicality of Leonida.',
+      'How GTA VI actually plays: combat, stealth, driving, the six-star wanted system, and what the released game confirms about mechanics in Leonida.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Grassrivers_07.0txitddjiq5o1.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI screenshot of the Grassrivers wetlands, used for the gameplay mechanics guide.',
     body: [
       {
         type: 'paragraph',
-        text: 'GTA VI\'s mechanics build on GTA V\'s foundation, but the trailers reveal real changes: more physical animation, a denser world that changes how stealth works, and water gameplay that is core rather than decorative. This guide covers what is confirmed and what it means for how you play.',
+        text: 'GTA VI\'s mechanics build on GTA V\'s foundation with real changes: more physical animation, a denser world that changes how stealth works, and water gameplay that is core rather than decorative. This guide covers what the released game and reputable post-launch guides confirm, and marks what still comes from trailer analysis.',
       },
       {
         type: 'heading',
@@ -1643,12 +1647,13 @@ export const seedEntries: SeedEntry[] = [
       },
       {
         type: 'paragraph',
-        text: 'Rockstar has not detailed the wanted system, but the density of the city implies a bigger role for identification: witnesses, cameras, and description-based searches rather than line-of-sight alone. The classic star system will return in some form; how Leonida\'s density changes it is one of the game\'s biggest open questions.',
+        text: 'The wanted system is now confirmed post-launch: six stars are back, according to IGN\'s GTA 6 guides, and identification matters more than line of sight alone. Vice City\'s crowds, cameras, and phones make witnesses a real mechanic, and IGN reports there is no lower-wanted-level cheat, so the reliable escape is breaking sight and leaving the search area. The wanted-levels guide covers the full escape routine.',
       },
     ],
     fields: {
-      confirmedBy: 'Trailer analysis and Rockstar descriptions',
+      confirmedBy: 'Released game plus IGN and PC Gamer post-launch guides',
       topics: 'Combat, stealth, driving, water, wanted levels',
+      lastUpdated: 'Checked November 30, 2026',
     },
     related_slugs: ['gta-6-beginners-guide', 'gta-6-cheats-database', 'gta-6-vs-gta-5', 'gta-6-animals-wildlife'],
   },
