@@ -1378,6 +1378,10 @@ export const seedEntries: SeedEntry[] = [
       'GTA 6 animals and wildlife database: every species confirmed in trailers and screenshots, from alligators and flamingos to sharks and Florida panthers.',
     excerpt:
       'GTA VI\'s ecosystem is the richest in the series: alligators in the swamps, flamingos on the coast, sharks offshore, and much more. Here is every confirmed species.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Grassrivers_07.0txitddjiq5o1.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI artwork showing the Grassrivers wetland habitat for Leonida wildlife.',
     body: [
       {
         type: 'paragraph',
@@ -1427,10 +1431,14 @@ export const seedEntries: SeedEntry[] = [
       'GTA 6 properties and businesses guide: confirmed shops, safehouses, and the businesses players can own, from Vice City nightclubs to Keys stilt houses.',
     excerpt:
       'From safehouses to nightclubs, here is what we know about buying, owning, and robbing businesses in GTA VI\'s Leonida.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Vice_City_14.0fu8u9jh5hkg7.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI Vice City scene representing the shops, venues, and businesses guide.',
     body: [
       {
         type: 'paragraph',
-        text: 'Businesses are how GTA turns a criminal empire into a game loop: buy, upgrade, defend, profit. GTA VI\'s trailers show a Leonida economy full of opportunities, from Vice City nightclubs to the kind of front businesses that GTA players know well. This guide tracks what is confirmed and what the series history tells us to expect.',
+        text: 'Businesses are how GTA turns a criminal empire into a game loop: buy, upgrade, defend, profit. The released game shows a Leonida economy built around nightlife, music, travel, and local commerce. This guide separates businesses shown in official material from ownership mechanics that Rockstar has not documented in detail.'
       },
       {
         type: 'heading',
@@ -1483,10 +1491,14 @@ export const seedEntries: SeedEntry[] = [
       'A directory of GTA 6 streamers and full playthroughs: how to find complete walkthroughs, which streamers cover story missions, and how to avoid spoilers.',
     excerpt:
       'How to find the best GTA VI playthroughs and streamers, organized by what they cover: full story runs, 100% completion, no-commentary walkthroughs, and spoiler-free starts.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/GTAVI_Launch_Trailer_poster.0_q-sdrgufc.s.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI launch trailer artwork for the streamer and playthrough directory.',
     body: [
       {
         type: 'paragraph',
-        text: 'GTA VI will be the biggest streamed game launch in history, and finding the right playthrough matters more than ever: watch the wrong one and you get spoiled, or you follow someone who skips the content you care about. This directory explains how to find what you need and will list specific streamers and channels once content exists to evaluate.',
+        text: 'GTA VI is now released, so finding the right playthrough matters more than ever: the wrong video can spoil a mission or skip the exact content you need. This directory focuses on useful formats, spoiler labels, and creator coverage that can be evaluated from the released game.'
       },
       {
         type: 'heading',
@@ -1520,11 +1532,11 @@ export const seedEntries: SeedEntry[] = [
       },
       {
         type: 'paragraph',
-        text: 'Streamers will be listed here only once GTA VI content exists to evaluate: full playthroughs with complete mission coverage, active GTA VI communities, and consistent spoiler labeling. We will not list fabricated subscriber counts or invent recommendations before launch.',
+        text: 'This directory lists formats and creators only when GTA VI content can be evaluated: complete mission coverage, active communities, clear spoiler labels, and useful navigation. Subscriber counts and rankings are not treated as quality proof, and a creator is never presented as an official Rockstar source.'
       },
     ],
     fields: {
-      status: 'Directory opens at launch',
+      status: 'Post-launch directory with spoiler and coverage checks',
       types: 'Story runs, 100% completion, no-commentary, spoiler-free',
     },
     related_slugs: ['gta-6-missions-list', 'gta-6-story-summary', 'gta-6-beginners-guide', 'gta-6-vs-gta-5'],
@@ -1539,11 +1551,15 @@ export const seedEntries: SeedEntry[] = [
     meta_description:
       'GTA 6 vs GTA 5 compared: map size and design, graphics and technology, protagonist structure, wildlife, water gameplay, and every confirmed difference.',
     excerpt:
-      'The definitive comparison: how GTA VI actually differs from GTA V, based on confirmed details rather than hype, from map design to the two-protagonist structure.',
+      'The definitive comparison: how GTA VI actually differs from GTA V, based on released-game details rather than hype, from map design to the two-protagonist structure.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_Beach_landscape.0419q._86ukpt.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI beach artwork showing Jason and Lucia, used for the GTA VI versus GTA V comparison.',
     body: [
       {
         type: 'paragraph',
-        text: 'GTA V set the bar in 2013, and GTA VI is the first Rockstar game built to clear it. This comparison sticks to what official material confirms and separates real differences from internet hype.',
+        text: 'GTA V set the bar in 2013, and GTA VI is the first Rockstar game built to move the series into the current console generation. This comparison sticks to released-game evidence and official material, separating real differences from internet hype.'
       },
       {
         type: 'heading',
@@ -1668,10 +1684,14 @@ export const seedEntries: SeedEntry[] = [
       'GTA 6 platforms and technical information: confirmed console releases, expected PC timing, performance targets, and everything Rockstar has officially said.',
     excerpt:
       'What is confirmed about GTA VI\'s platforms, release timing, and technical targets, and what is still officially unknown.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Official_Cover_Art_landscape.12.uu2irr.2_a.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI cover art for the platforms and technical information guide.',
     body: [
       {
         type: 'paragraph',
-        text: 'Rockstar has confirmed GTA VI for PlayStation 5 and Xbox Series X|S, with a release window of May 26, 2026. A PC version has not been announced. Rockstar\'s history is consistent: their games launch on console first, with PC following one to two years later. Expect the same pattern, but treat any PC date as speculation until Rockstar says otherwise.',
+        text: 'GTA VI launched on November 19, 2026 for PlayStation 5 and Xbox Series X|S. A PC version has not been announced by Rockstar. This guide keeps launch facts separate from expectations about future hardware support, so no unofficial PC date is presented as news.'
       },
       {
         type: 'heading',
@@ -1681,8 +1701,8 @@ export const seedEntries: SeedEntry[] = [
         type: 'table',
         headers: ['Platform', 'Status', 'Notes'],
         rows: [
-          ['PlayStation 5', 'Confirmed', 'Launch platform, May 26, 2026'],
-          ['Xbox Series X|S', 'Confirmed', 'Launch platform, May 26, 2026'],
+          ['PlayStation 5', 'Confirmed', 'Launch platform, November 19, 2026'],
+          ['Xbox Series X|S', 'Confirmed', 'Launch platform, November 19, 2026'],
           ['PC', 'Not announced', 'Rockstar historically follows console launch'],
           ['PS4 / Xbox One', 'Not announced', 'Older consoles unlikely given technical scope'],
         ],
@@ -1693,7 +1713,7 @@ export const seedEntries: SeedEntry[] = [
       },
       {
         type: 'paragraph',
-        text: 'Rockstar has not published performance targets. Based on their last generation of releases, expect a choice between fidelity and performance modes on console, targeting 30 or 60 frames per second respectively, with dynamic resolution. The density of Vice City crowds is the real technical showcase and the likely constraint.',
+        text: 'Rockstar has not published a universal performance table for every console mode. Performance depends on the selected display setting, patch version, and console model, so claims about a guaranteed frame rate should be treated as testing notes rather than official specifications. The released game\'s crowd density, lighting, water, and streaming systems are its clearest technical showcase.'
       },
       {
         type: 'heading',
@@ -1703,8 +1723,8 @@ export const seedEntries: SeedEntry[] = [
         type: 'list',
         items: [
           'Announced: December 2023 with the first trailer.',
-          'Second trailer: May 2025, confirming the May 26, 2026 date.',
-          'Release: May 26, 2026 on PS5 and Xbox Series X|S.',
+          'Second trailer: May 2025, confirming the November 19, 2026 release date.',
+          'Release: November 19, 2026 on PS5 and Xbox Series X|S.'
         ],
       },
     ],
@@ -1726,6 +1746,10 @@ export const seedEntries: SeedEntry[] = [
       'GTA 6 official updates and discoveries: a timeline of Rockstar announcements, trailer releases, and confirmed details, plus what is still unconfirmed.',
     excerpt:
       'A timeline of everything Rockstar has officially confirmed about GTA VI, in order, with sources, so you always know what is real and what is rumor.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/GTAVI_Trailer2_poster.0cosv-uzbpt91.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI Trailer 2 artwork for the official updates and discoveries timeline.',
     body: [
       {
         type: 'paragraph',
@@ -1742,6 +1766,8 @@ export const seedEntries: SeedEntry[] = [
           ['December 2023', 'GTA VI announced; first trailer reveals Vice City, Lucia, Jason, and the 2025 window', 'Rockstar Games'],
           ['May 2025', 'Second trailer; release date set to May 26, 2026; new screenshots', 'Rockstar Games'],
           ['May 2025', 'Confirmed characters detailed on the official website', 'Rockstar Games'],
+          ['November 19, 2026', 'GTA VI launched on PlayStation 5 and Xbox Series X|S', 'Rockstar Games'],
+          ['Post-launch 2026', 'Cheats, wanted-level behavior, and challenge requirements documented by reputable guides', 'IGN, PC Gamer, GamesRadar+'],
         ],
       },
       {
@@ -1767,7 +1793,7 @@ export const seedEntries: SeedEntry[] = [
       },
     ],
     fields: {
-      lastConfirmed: 'May 2025 second trailer',
+      lastConfirmed: 'November 19, 2026 launch and post-launch guide checks',
       policy: 'Official announcements only',
     },
     related_slugs: ['gta-6-platforms-technical', 'gta-6-story-summary', 'gta-6-popular-articles', 'gta-6-vs-gta-5'],
@@ -1782,11 +1808,15 @@ export const seedEntries: SeedEntry[] = [
     meta_description:
       'Popular GTA 6 articles: deep dives on the map, characters, story, and what the trailers reveal, plus the guides and analysis readers use most.',
     excerpt:
-      'Our most useful GTA VI writing in one place: trailer analysis, map deep dives, and the guides that answer the questions players actually ask.',
+      'Our most useful GTA VI writing in one place: trailer analysis, map deep dives, and practical guides that answer the questions players actually ask.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/GTAVI_An_Extended_Look_poster.0ijbsha5fo1te.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI Extended Look artwork for the popular articles collection.',
     body: [
       {
         type: 'paragraph',
-        text: 'This page collects the most useful GTA VI analysis and guides on EditSFieldAI, from frame-by-frame trailer breakdowns to the practical guides players search for most. Every article links into the knowledge database, so you can go from an overview to the detail behind it.',
+        text: 'This page collects original GTA VI analysis and practical guides, from trailer evidence and map regions to the post-launch wanted system and cheat unlocks. Every article links into the knowledge database, uses a real cover image, and separates Rockstar-confirmed facts from press-reported details.'
       },
       {
         type: 'heading',
@@ -1795,10 +1825,10 @@ export const seedEntries: SeedEntry[] = [
       {
         type: 'list',
         items: [
-          'The full map overview: every confirmed region of Leonida and what happens there.',
-          'The GTA VI vs GTA V comparison: real differences, not hype.',
-          'The beginner\'s guide: what to do first when the game launches.',
-          'The vehicles database: every confirmed car, boat, and aircraft.',
+          'GTA 6 Map Regions Explained: Vice City, the Keys, Grassrivers, and Port Gellhorn.',
+          'GTA 6 Trailer 2 Breakdown: what Rockstar actually confirmed about Jason, Lucia, and Leonida.',
+          'GTA 6 Wanted Levels and Cheats: six stars, the story gate, and reported D-pad inputs.',
+          'GTA 6 Vehicles Explained: cars, boats, airboats, and the real-world designs behind them.',
         ],
       },
       {
@@ -1814,7 +1844,113 @@ export const seedEntries: SeedEntry[] = [
       editorialStandard: 'Confirmed facts sourced, speculation labeled',
       lastUpdated: 'With every Rockstar announcement',
     },
-    related_slugs: ['gta-6-map-overview', 'gta-6-vs-gta-5', 'gta-6-official-updates', 'gta-6-beginners-guide'],
+    related_slugs: ['gta-6-map-regions-explained', 'gta-6-trailer-2-breakdown', 'gta-6-jason-lucia-story-analysis', 'gta-6-map-overview', 'gta-6-official-updates'],
+  },
+
+  {
+    slug: 'gta-6-map-regions-explained',
+    category: 'articles',
+    title: 'GTA 6 Map Regions Explained: Vice City, the Keys & Leonida',
+    seo_title: 'GTA 6 Map Regions Explained – Vice City, Keys, Wetlands & More',
+    meta_description:
+      'GTA 6 map regions explained using Rockstar material: Vice City, the Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, and what each region means for gameplay.',
+    excerpt:
+      'A source-led tour of the GTA VI map: the city, islands, wetlands, port, and rural spaces Rockstar has shown, with confirmed details separated from map-size speculation.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Port_Gellhorn_07.053ldlg0m.2r..jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI image of Port Gellhorn, one of the confirmed Leonida map regions.',
+    body: [
+      { type: 'paragraph', text: 'GTA VI is set in the state of Leonida, not only inside Vice City. Rockstar\'s official material shows a coastal map that moves from dense urban streets to islands, wetlands, a working port, and rural roads. Rockstar has not published an acreage comparison with GTA V, so this article focuses on what each named region contributes rather than repeating unverified size claims.' },
+      { type: 'heading', text: 'Vice City' },
+      { type: 'paragraph', text: 'Vice City is the urban anchor: beaches, nightlife, dense traffic, apartment towers, and the street-level culture that makes the city feel watched. The city is the best place to study crowds, witnesses, shops, and the contrast between polished tourist districts and rougher neighborhoods.' },
+      { type: 'heading', text: 'Leonida Keys' },
+      { type: 'paragraph', text: 'The Leonida Keys extend the map into a chain of islands and shallow-water routes. Rockstar\'s screenshots show bridges, boats, coastal homes, and open water, making the Keys more than a scenic detour: they change how players plan travel and escapes.' },
+      { type: 'heading', text: 'Grassrivers and the wetlands' },
+      { type: 'paragraph', text: 'Grassrivers is the wetland region, where airboats, marsh routes, wildlife, and low-lying terrain create a different rhythm from Vice City. It is also where Rockstar\'s environmental storytelling is most visible, with wildlife and water shaping the landscape.' },
+      { type: 'heading', text: 'Port Gellhorn and Ambrosia' },
+      { type: 'paragraph', text: 'Port Gellhorn brings a coastal working-town atmosphere, while Ambrosia represents Leonida\'s rural and industrial interior. Official images show that the map is built from distinct places with their own visual language, not one city stretched across empty land.' },
+      { type: 'heading', text: 'What remains unknown' },
+      { type: 'list', items: [
+        'Rockstar has not published the exact map area or a direct GTA V size comparison.',
+        'The final boundaries and every named settlement should be checked against the released map, not fan-made overlays.',
+        'A large map does not automatically mean more meaningful content, so this site tracks activities and missions separately from geography.',
+      ] },
+      { type: 'paragraph', text: 'Sources: Rockstar Games official GTA VI trailers and location media, cross-checked against the released-game region coverage used by the GTA 6 locations database.' },
+    ],
+    fields: { articleType: 'Map analysis', confirmed: 'Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia', source: 'Rockstar Games official media and location database' },
+    related_slugs: ['gta-6-map-overview', 'vice-city', 'leonida-keys', 'grassrivers', 'port-gellhorn', 'ambrosia'],
+  },
+  {
+    slug: 'gta-6-trailer-2-breakdown',
+    category: 'articles',
+    title: 'GTA 6 Trailer 2 Breakdown: What Rockstar Confirmed',
+    seo_title: 'GTA 6 Trailer 2 Breakdown – Characters, Story & Gameplay Details',
+    meta_description:
+      'GTA 6 Trailer 2 breakdown: the Rockstar-confirmed details about Jason, Lucia, Leonida, vehicles, missions, wildlife, and gameplay that survive close reading.',
+    excerpt:
+      'A careful breakdown of GTA VI Trailer 2 that distinguishes visible Rockstar evidence from theories the trailer does not prove.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/GTAVI_Trailer2_poster.0cosv-uzbpt91.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI Trailer 2 poster used for the trailer breakdown article.',
+    body: [
+      { type: 'paragraph', text: 'Trailer 2 is valuable because it shows GTA VI as a connected story rather than a collection of isolated screenshots. It gives clear evidence about Jason and Lucia, the criminal partnership at the center of the game, while also showing the transport, wildlife, neighborhoods, and social spaces that make up Leonida.' },
+      { type: 'heading', text: 'Jason and Lucia are the story\'s center' },
+      { type: 'paragraph', text: 'The trailer frames Jason and Lucia as partners who share risk, travel, and criminal plans. That supports the two-protagonist structure, but a trailer scene should not be used to claim that every moment allows free character switching or that every visible activity is a player mission.' },
+      { type: 'heading', text: 'Leonida is built around contrast' },
+      { type: 'list', items: [
+        'Vice City nightlife sits beside quieter suburban streets and working neighborhoods.',
+        'The Keys and wetlands expand travel beyond ordinary road driving.',
+        'Port and rural scenes show that the story moves beyond the neon city.',
+        'Wildlife appears as part of the environment rather than as a single scripted background shot.',
+      ] },
+      { type: 'heading', text: 'Vehicles are part of the identity' },
+      { type: 'paragraph', text: 'Cars, motorcycles, boats, aircraft, and airboats appear as tools for different parts of Leonida. The trailer confirms variety and setting, but it does not confirm every vehicle\'s name, price, handling statistic, or availability in free roam. Those details belong in the vehicle database only after they are sourced.' },
+      { type: 'heading', text: 'How to read trailer evidence' },
+      { type: 'list', items: [
+        'Visible characters and locations are evidence of inclusion, not proof of their full story role.',
+        'A cinematic action is not automatically a repeatable gameplay mechanic.',
+        'Official captions, Rockstar character pages, and released-game testing outrank fan theories.',
+        'If Rockstar has not stated a feature, this site labels it as analysis or leaves it unknown.',
+      ] },
+      { type: 'paragraph', text: 'Source: Rockstar Games official Trailer 2 and official GTA VI media, cross-checked with the character, missions, locations, and vehicles entries in this database.' },
+    ],
+    fields: { articleType: 'Trailer analysis', source: 'Rockstar Games Trailer 2 and official media', certainty: 'Visible evidence separated from interpretation' },
+    related_slugs: ['gta-6-story-summary', 'lucia-caminos', 'jason-duval', 'gta-6-missions-list', 'gta-6-vehicles-list'],
+  },
+  {
+    slug: 'gta-6-jason-lucia-story-analysis',
+    category: 'articles',
+    title: 'Jason and Lucia in GTA 6: Story, Trust & the Bonnie-and-Clyde Frame',
+    seo_title: 'GTA 6 Jason and Lucia – Story Relationship & Character Analysis',
+    meta_description:
+      'GTA 6 Jason and Lucia analysis: what Rockstar confirms about their backgrounds, partnership, family pressure, and the Bonnie-and-Clyde framing without inventing story spoilers.',
+    excerpt:
+      'What Rockstar\'s official character profiles reveal about Jason and Lucia, and what their partnership suggests without turning trailer interpretation into fact.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_Beach_landscape.0419q._86ukpt.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games landscape artwork of Jason and Lucia together in GTA VI.',
+    body: [
+      { type: 'paragraph', text: 'Jason Duval and Lucia Caminos are GTA VI\'s two playable protagonists. Rockstar presents them as a modern Bonnie-and-Clyde-style duo, but the important detail is not the comparison alone: their official profiles establish two people with different pressures who choose to trust each other inside a dangerous criminal world.' },
+      { type: 'heading', text: 'Lucia\'s confirmed starting point' },
+      { type: 'paragraph', text: 'Rockstar\'s Only in Leonida profile introduces Lucia after her release from Leonida Penitentiary. Her family history, her mother\'s hopes, and the line about making only smart moves give her an immediate motive: she wants a better life and is prepared to act rather than wait for it.' },
+      { type: 'heading', text: 'Jason\'s confirmed background' },
+      { type: 'paragraph', text: 'Jason\'s official profile describes a former army recruit who grew up around hustlers and criminals. He wants an easy life, but his experience and connections pull him toward risk. That tension explains why Lucia\'s ambition and Jason\'s caution can work together without making them identical characters.' },
+      { type: 'heading', text: 'Why trust matters' },
+      { type: 'paragraph', text: 'The official material repeatedly returns to trust: plans only work when both people share the risk. That is a story theme, not proof of a specific betrayal, ending, or mission outcome. No leaked plot detail is treated as official here.' },
+      { type: 'heading', text: 'What players can safely expect' },
+      { type: 'list', items: [
+        'Both protagonists are central to the released campaign.',
+        'Their relationship connects the personal story to robberies, travel, and life in Leonida.',
+        'The game uses their contrast to give missions different emotional and practical stakes.',
+        'The complete ending and unshown plot turns should be discussed only with a clear spoiler warning and a reliable source.',
+      ] },
+      { type: 'paragraph', text: 'Sources: Rockstar Games official Lucia and Jason character profiles, official trailers, and the character database entries for both protagonists.' },
+    ],
+    fields: { articleType: 'Character analysis', source: 'Rockstar Games official character profiles', spoilerPolicy: 'No leaks or unverified ending claims' },
+    related_slugs: ['lucia-caminos', 'jason-duval', 'gta-6-story-summary', 'gta-6-beginners-guide'],
   },
 
   // ============ FAQ ============
@@ -1826,7 +1962,11 @@ export const seedEntries: SeedEntry[] = [
     meta_description:
       'Straight answers to the most asked GTA 6 questions: release date, platforms, map size, characters, price, PC version, and cheats, with sources for every confirmed fact.',
     excerpt:
-      'Direct answers to the questions players ask most about GTA VI, from the release date to the map, characters, and platforms, with a source behind every confirmed fact.',
+      'Direct answers to the questions players ask most about GTA VI, from the release date to the map, characters, platforms, and post-launch cheats, with a source behind every confirmed fact.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Official_Cover_Art_landscape.12.uu2irr.2_a.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI cover art for the frequently asked questions page.',
     body: [
       {
         type: 'paragraph',
@@ -1838,7 +1978,7 @@ export const seedEntries: SeedEntry[] = [
       },
       {
         type: 'paragraph',
-        text: 'May 26, 2026, confirmed by Rockstar with the second trailer in May 2025. It launches on PlayStation 5 and Xbox Series X|S on that date.',
+        text: 'GTA VI launched on November 19, 2026 for PlayStation 5 and Xbox Series X|S. The release date was announced by Rockstar in May 2025 alongside the second trailer.'
       },
       {
         type: 'heading',
@@ -1846,7 +1986,7 @@ export const seedEntries: SeedEntry[] = [
       },
       {
         type: 'paragraph',
-        text: 'PlayStation 5 and Xbox Series X|S are confirmed. A PC version has not been announced; based on Rockstar\'s history with GTA V and Red Dead Redemption 2, PC typically follows the console launch by one to two years, but that pattern is expectation, not a confirmed date.',
+        text: 'The released game is available on PlayStation 5 and Xbox Series X|S. Rockstar has not announced a PC version or a PC release date, so any specific PC timing remains unconfirmed.'
       },
       {
         type: 'heading',
@@ -1878,7 +2018,7 @@ export const seedEntries: SeedEntry[] = [
       },
       {
         type: 'paragraph',
-        text: 'Rockstar has not published the cheat list. Our cheats page explains how to spot fake lists and will catalog verified codes after launch, with nothing fabricated in the meantime.',
+        text: 'Post-launch guides report 61 cheats across player, combat, vehicle, environment, and screen-filter categories. Access is gated behind all 91 story missions and individual challenges; our cheats database labels cross-reported inputs and disagreements instead of calling them Rockstar-confirmed.'
       },
       {
         type: 'heading',
@@ -1899,7 +2039,7 @@ export const seedEntries: SeedEntry[] = [
     ],
     fields: {
       answersSourced: 'Every answer links to its official source or states it is unconfirmed',
-      lastUpdated: 'With every Rockstar announcement',
+      lastUpdated: 'Checked against the November 2026 launch and post-launch guides',
     },
     related_slugs: ['gta-6-platforms-technical', 'gta-6-official-updates', 'gta-6-map-overview', 'lucia-caminos'],
   },

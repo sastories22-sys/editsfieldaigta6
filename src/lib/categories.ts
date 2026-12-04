@@ -66,7 +66,7 @@ export const CATEGORIES: CategoryMeta[] = [
     href: '/cheats',
     sectionTitle: 'GTA 6 Cheats & Codes Database',
     sectionIntro:
-      'A cheats database with a spine: no fabricated codes, no clickbait lists. Until codes are verified, this section explains how GTA cheats work, what Rockstar has confirmed, and how to spot fakes.',
+      'A post-launch cheats database with a spine: no fabricated codes, no clickbait lists. Find the 91-mission unlock gate, challenge requirements, cross-reported D-pad inputs, and honest notes where reputable guides disagree.',
     exploreLabel: 'Explore All Cheats',
   },
   {
