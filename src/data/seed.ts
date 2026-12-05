@@ -1729,7 +1729,7 @@ export const seedEntries: SeedEntry[] = [
       },
     ],
     fields: {
-      releaseDate: 'May 26, 2026',
+      releaseDate: 'November 19, 2026',
       platforms: 'PS5, Xbox Series X|S (PC not announced)',
       developer: 'Rockstar Games',
     },
@@ -1764,7 +1764,7 @@ export const seedEntries: SeedEntry[] = [
         headers: ['Date', 'What was confirmed', 'Source'],
         rows: [
           ['December 2023', 'GTA VI announced; first trailer reveals Vice City, Lucia, Jason, and the 2025 window', 'Rockstar Games'],
-          ['May 2025', 'Second trailer; release date set to May 26, 2026; new screenshots', 'Rockstar Games'],
+          ['May 2025', 'Second trailer; release date set to November 19, 2026; new screenshots', 'Rockstar Games'],
           ['May 2025', 'Confirmed characters detailed on the official website', 'Rockstar Games'],
           ['November 19, 2026', 'GTA VI launched on PlayStation 5 and Xbox Series X|S', 'Rockstar Games'],
           ['Post-launch 2026', 'Cheats, wanted-level behavior, and challenge requirements documented by reputable guides', 'IGN, PC Gamer, GamesRadar+'],
