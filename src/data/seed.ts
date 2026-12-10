@@ -9,7 +9,8 @@ export type BodyBlock =
   | { type: 'heading'; text: string }
   | { type: 'list'; items: string[] }
   | { type: 'quote'; text: string; cite?: string }
-  | { type: 'table'; headers: string[]; rows: string[][] };
+  | { type: 'table'; headers: string[]; rows: string[][] }
+  | { type: 'video'; videoId: string; title: string };
 
 export interface SeedEntry {
   slug: string;
@@ -1534,12 +1535,771 @@ export const seedEntries: SeedEntry[] = [
         type: 'paragraph',
         text: 'This directory lists formats and creators only when GTA VI content can be evaluated: complete mission coverage, active communities, clear spoiler labels, and useful navigation. Subscriber counts and rankings are not treated as quality proof, and a creator is never presented as an official Rockstar source.'
       },
+      {
+        type: 'heading',
+        text: 'The twelve biggest GTA VI launch streams we cover',
+      },
+      {
+        type: 'paragraph',
+        text: 'Using Streams Charts tracking of the most-viewed GTA VI launch-window uploads, we profile twelve creators whose launch streams defined the release: IShowSpeed, Kai Cenat, CarryMinati (CarryisLive), Mythpat, Ducky Reloaded, Windah Basudara, Gameplayrj, Typical Gamer, TGG, PAULINHO O LOKO, DjMaRiiO, and DarkViperAU. Each profile page embeds the creator\'s verified GTA VI stream video where one could be confirmed, so you can watch without leaving this site, and covers what their playthrough included: missions, characters, map exploration, and vehicles. View counts on those pages are recording views from the launch window, not concurrent live viewers, and two creators (Ducky Reloaded and DarkViperAU) are tracked differently from the rest, as noted on their pages.'
+      },
+      {
+        type: 'table',
+        headers: ['Creator', 'Country', 'Launch-window reach', 'Known for'],
+        rows: [
+          ['IShowSpeed', 'United States', 'About 65 million launch-stream views', 'Marathon streams, Vice City exploration, Easter egg hunts'],
+          ['Kai Cenat', 'United States', 'About 12 million', 'Multi-day launch marathon with a finale stream'],
+          ['CarryMinati (CarryisLive)', 'India', 'About 17 million', 'Hindi launch marathon with PS5 giveaways'],
+          ['Mythpat', 'India', 'About 15.7 million', 'Hindi first-playthrough coverage'],
+          ['Ducky Reloaded', 'Pakistan', 'About 3.7 million on Part 1', 'Multi-part launch marathon, different counting method'],
+          ['Windah Basudara', 'Indonesia', 'About 11.9 million', 'Indonesian-language daily GTA VI series'],
+          ['Gameplayrj', 'Brazil', 'About 10 million', 'Portuguese all-day launch stream'],
+          ['Typical Gamer', 'Canada', 'About 7.1 million', 'Early-access free roam and stunts'],
+          ['TGG', 'Australia', 'About 9.3 million', 'Mission-focused guides and mechanics breakdowns'],
+          ['PAULINHO O LOKO', 'Brazil', 'About 7.4 million', 'Portuguese launch coverage'],
+          ['DjMaRiiO', 'Spain', 'About 6.3 million', 'Spanish launch coverage'],
+          ['DarkViperAU', 'Australia', 'About 3 million, different tracking', 'Analysis, facts videos, and Shorts'],
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Source: Streams Charts, GTA 6 most-viewed YouTube streams tracking, November 2026. Figures describe views accumulated by launch-window recording uploads, and each profile page explains exactly what its numbers do and do not mean.'
+      },
     ],
     fields: {
-      status: 'Post-launch directory with spoiler and coverage checks',
+      status: 'Post-launch directory with 12 creator profiles',
       types: 'Story runs, 100% completion, no-commentary, spoiler-free',
+      source: 'Streams Charts launch-window tracking plus channel checks',
     },
-    related_slugs: ['gta-6-missions-list', 'gta-6-story-summary', 'gta-6-beginners-guide', 'gta-6-vs-gta-5'],
+    related_slugs: ['ishowspeed', 'kai-cenat', 'carryminati', 'mythpat', 'ducky-reloaded', 'windah-basudara', 'gameplayrj', 'typical-gamer', 'tgg', 'paulinho-o-loko', 'djmariio', 'darkviperau'],
+  },
+
+  // ============ STREAMER PROFILES ============
+  {
+    slug: 'ishowspeed',
+    category: 'streamers',
+    title: 'IShowSpeed GTA 6 Launch Stream: The Marathon That Broke Records',
+    seo_title: 'IShowSpeed GTA 6 Stream – Launch Marathon, Views & What He Did',
+    meta_description:
+      'IShowSpeed\'s GTA 6 launch marathon explained: his verified launch stream video, Vice City exploration, Easter egg hunts, and how his 65 million launch views compare.',
+    excerpt:
+      ' Darren Watkins Jr. ran the most-watched GTA VI launch stream tracked by Streams Charts: a multi-day marathon through Vice City, the story, and every Easter egg chat could find.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/GTAVI_Launch_Trailer_poster.0_q-sdrgufc.s.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI launch trailer artwork, used for the IShowSpeed GTA 6 stream profile.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'IShowSpeed (Darren Watkins Jr.) delivered the single most-viewed GTA VI launch stream among tracked creators, with roughly 65 million views on his launch-window uploads according to Streams Charts. His stream was less a walkthrough and more a public event: a marathon session that rolled from his first moments in Leonida deep into the story, fueled by chat, reactions, and a habit of shouting out every Easter egg before the chat could type it.'
+      },
+      { type: 'heading', text: 'Watch his GTA VI launch stream' },
+      {
+        type: 'video',
+        videoId: 'qSyo5d-dVzA',
+        title: 'IShowSpeed plays GTA 6: launch stream (verified upload from his channel)',
+      },
+      {
+        type: 'paragraph',
+        text: 'The video above is the verified launch upload from IShowSpeed\'s own channel, checked against his channel before being embedded here. He followed it with a day-two continuation stream and, later, a 100% push toward the final mission, so the marathon covers far more than the first hours.'
+      },
+      { type: 'heading', text: 'How the game felt to him' },
+      {
+        type: 'paragraph',
+        text: 'Speed played GTA VI the way he plays everything: at full volume. The moments that defined his run were the ones the trailers promised, disarming NPCs in Vice City, discovering you can work out at the gym, reacting to KFC existing in the game, and losing his mind over story beats he refused to have spoiled. His launch stream doubled as the internet\'s biggest reaction test for Rockstar\'s animation and crowd work, and the verdict was loud and positive.'
+      },
+      { type: 'heading', text: 'What his playthrough covered' },
+      {
+        type: 'list',
+        items: [
+          'Missions: the opening story chain in the Keys, then a long Vice City stretch, eventually pushing toward the final mission in a separate 100% stream.',
+          'Characters: Jason and Lucia as the core, with the NPC reactions of Vice City locals becoming a running theme of his stream.',
+          'Map: heavy Vice City exploration first, with the Keys and surrounding Leonida regions covered as the marathon went on.',
+          'Vehicles: cars grabbed off the street on camera, including a much-shouted-about new car moment early in day two of the stream.',
+        ],
+      },
+      { type: 'heading', text: 'What the numbers mean' },
+      {
+        type: 'paragraph',
+        text: 'The 65 million figure from Streams Charts counts views accumulated by his launch-window recording uploads, not people watching live at the same moment. His stream also ran across multiple days and uploads, so treat any single number as a launch-window total rather than one video. Even with that caution, no other tracked creator came close during launch week.'
+      },
+      {
+        type: 'paragraph',
+        text: 'Source: Streams Charts, GTA 6 most-viewed YouTube streams tracking, November 2026; video ID verified against the IShowSpeed channel.'
+      },
+    ],
+    fields: {
+      realName: 'Darren Watkins Jr.',
+      channel: 'IShowSpeed on YouTube',
+      country: 'United States',
+      launchViews: 'About 65 million launch-stream views (Streams Charts)',
+      language: 'English',
+      streamStyle: 'Multi-day marathon, reactions, Easter egg hunting',
+    },
+    related_slugs: ['gta-6-streamer-directory', 'kai-cenat', 'vice-city', 'gta-6-easter-eggs'],
+  },
+  {
+    slug: 'kai-cenat',
+    category: 'streamers',
+    title: 'Kai Cenat GTA 6 Stream: The Multi-Day Launch Marathon',
+    seo_title: 'Kai Cenat GTA 6 Stream – Launch Marathon, Finale & What He Played',
+    meta_description:
+      'Kai Cenat\'s GTA 6 launch marathon explained: his verified Day 1 stream video, the story missions he cleared, his finale, and what his 12 million launch views actually count.',
+    excerpt:
+      'Kai Cenat turned the GTA VI launch into a multi-day event: a Day 1 marathon, a Day 2 continuation, and a finale stream where he beat the game in front of millions.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_01.0naeahss9-1x6.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI artwork of Jason and Lucia, used for the Kai Cenat GTA 6 stream profile.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Kai Cenat\'s GTA VI launch reached about 12 million views across his launch-window uploads according to Streams Charts, and the structure of his coverage made it stand out: a Day 1 first-time marathon, a Day 2 continuation, a Day 3 reset, and then a dedicated finale stream where he finished the story. It was entertainment-first streaming, but the story got finished on camera.'
+      },
+      { type: 'heading', text: 'Watch his GTA VI Day 1 stream' },
+      {
+        type: 'video',
+        videoId: 'H-4PyJlhI9g',
+        title: 'Kai Cenat plays GTA 6 for the first time, Day 1 (verified upload from his channel)',
+      },
+      {
+        type: 'paragraph',
+        text: 'The video above is the verified Day 1 upload from the Kai Cenat Live channel, checked against the channel before embedding. His finale (BEATING GTA 6) and the Day 2 and Day 3 uploads sit on the same channel, so the entire arc from prologue to ending is watchable in order.'
+      },
+      { type: 'heading', text: 'How the game felt to him' },
+      {
+        type: 'paragraph',
+        text: 'Kai\'s verdict after beating the game was blunt: the realism is a 10 out of 10, the map size is crazy, and the amount of things to do is insane, though the tone is more serious and emotional than GTA 5. He compared the series\' rhythm of alternating dark and comedic stories and placed GTA VI firmly on the serious end. On stream, his highlights were the opening prologue, a fishing mission that opens the story, house repairs at Jason\'s place, and a pair of rampages that ended exactly how you would expect.'
+      },
+      { type: 'heading', text: 'What his playthrough covered' },
+      {
+        type: 'list',
+        items: [
+          'Missions: the prologue, Gone Fishing, the Lab Fees and Pipework story chains, and the full run to the finale and ending across his marathon days.',
+          'Characters: Jason and Lucia\'s early story, with Lucia\'s prison call and the house-building beats among his most-clipped moments.',
+          'Map: the early neighborhoods around Jason\'s house, free roam across town by bike, and a dedicated map-exploration stream after the finale.',
+          'Vehicles: street cars, a busted bike ride across town, and a post-game bank-robbing spree through Vice City free roam.',
+        ],
+      },
+      { type: 'heading', text: 'What the numbers mean' },
+      {
+        type: 'paragraph',
+        text: 'The 12 million figure is Streams Charts\' count of views on his launch-window uploads, not simultaneous live viewers. His coverage is split across several videos (Day 1, Day 2, Day 3, finale, and exploration streams), so the total is cumulative. The Day 1 upload alone accounts for roughly 7 million of it.'
+      },
+      {
+        type: 'paragraph',
+        text: 'Source: Streams Charts, GTA 6 most-viewed YouTube streams tracking, November 2026; video ID verified against the Kai Cenat Live channel.'
+      },
+    ],
+    fields: {
+      realName: 'Kai Cenat',
+      channel: 'Kai Cenat Live on YouTube',
+      country: 'United States',
+      launchViews: 'About 12 million launch-stream views (Streams Charts)',
+      language: 'English',
+      streamStyle: 'Multi-day story marathon with a dedicated finale',
+    },
+    related_slugs: ['gta-6-streamer-directory', 'ishowspeed', 'gta-6-story-summary', 'gta-6-missions-list'],
+  },
+  {
+    slug: 'carryminati',
+    category: 'streamers',
+    title: 'CarryMinati GTA 6 Stream: The Record Indian Launch Marathon',
+    seo_title: 'CarryMinati GTA 6 Stream – CarryisLive Launch Marathon & Giveaway',
+    meta_description:
+      'CarryMinati\'s GTA 6 launch stream on CarryisLive explained: his verified CARRYMINATI PLAYS GTA VI video, the Hindi marathon, PS5 giveaways, and what his 17 million views count.',
+    excerpt:
+      'Ajey Nagar\'s CARRYMINATI PLAYS GTA VI marathon ran close to ten hours, gave away two PS5 consoles, and became the biggest Indian GTA VI launch stream tracked.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Vice_City_14.0fu8u9jh5hkg7.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI Vice City artwork, used for the CarryMinati GTA 6 stream profile.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'CarryMinati (Ajey Nagar) streamed GTA VI on his CarryisLive channel under the title CARRYMINATI PLAYS GTA VI, and the launch upload crossed 17 million views in Streams Charts\' launch-window tracking. The marathon ran for roughly 9 hours 45 minutes, turned the release into a community event with two personally signed PS5 consoles as giveaways, and gave his audience exactly what they wanted: NPCs provoked, cars crashed, and funny moments narrated in Hindi.'
+      },
+      { type: 'heading', text: 'Watch his GTA VI launch stream' },
+      {
+        type: 'video',
+        videoId: 'irNhWMG560k',
+        title: 'CARRYMINATI PLAYS GTA VI (verified upload from the CarryisLive channel)',
+      },
+      {
+        type: 'paragraph',
+        text: 'The video above is the verified launch upload from the CarryisLive channel, checked against the channel before embedding. He has continued GTA VI streams since, including story progression and car-hunting sessions, so the launch marathon is the start of the coverage rather than all of it.'
+      },
+      { type: 'heading', text: 'How the game felt to him' },
+      {
+        type: 'paragraph',
+        text: 'His running commentary treated GTA VI\'s driving as the immediate star of the show, and the hardest part: early in the stream he was wrestling with the handling of a car on wet roads while the chat dissected every camera angle the game\'s cinematic mode offered. The stream\'s tone was classic CarryisLive, half gameplay and half comedy, with the NPCs and traffic physics of Vice City supplying most of the material.'
+      },
+      { type: 'heading', text: 'What his playthrough covered' },
+      {
+        type: 'list',
+        items: [
+          'Missions: the opening story beats through the first Vice City chapters, played live across the near-ten-hour marathon.',
+          'Characters: Jason and Lucia\'s early story, with plenty of attention on how the game\'s NPCs react to the player.',
+          'Map: Vice City streets first, with the stream following the early story route rather than rushing the whole state.',
+          'Vehicles: a long line of stolen cars tested on camera, with driving physics as a constant topic in chat.',
+        ],
+      },
+      { type: 'heading', text: 'What the numbers mean' },
+      {
+        type: 'paragraph',
+        text: 'The 17 million figure from Streams Charts counts views on his launch-window recording upload, not concurrent live viewers. The upload itself has kept growing since launch week, and his later GTA VI streams are counted separately.'
+      },
+      {
+        type: 'paragraph',
+        text: 'Source: Streams Charts, GTA 6 most-viewed YouTube streams tracking, November 2026; video ID verified against the CarryisLive channel.'
+      },
+    ],
+    fields: {
+      realName: 'Ajey Nagar',
+      channel: 'CarryisLive on YouTube',
+      country: 'India',
+      launchViews: 'About 17 million launch-stream views (Streams Charts)',
+      language: 'Hindi',
+      streamStyle: 'Launch marathon with community giveaways',
+    },
+    related_slugs: ['gta-6-streamer-directory', 'mythpat', 'vice-city', 'gta-6-vehicles-list'],
+  },
+  {
+    slug: 'mythpat',
+    category: 'streamers',
+    title: 'Mythpat GTA 6 Stream: Welcome to Vice City in Hindi',
+    seo_title: 'Mythpat GTA 6 Stream – Hindi Launch Stream & Playthrough Guide',
+    meta_description:
+      'Mythpat\'s GTA 6 launch stream explained: his verified Welcome to Vice City video, the Hindi first playthrough, his episode series, and what his 15.7 million views count.',
+    excerpt:
+      'Mithilesh Patankar opened GTA VI in Hindi for a huge live audience, then turned his launch stream into an episodic series through the story, one chapter at a time.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Port_Gellhorn_07.053ldlg0m.2r..jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI Port Gellhorn artwork, used for the Mythpat GTA 6 stream profile.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Mythpat (Mithilesh Patankar) streamed GTA VI in Hindi under the title Welcome to Vice City! GTA 6 LIVE, and Streams Charts credit his launch-window uploads with about 15.7 million views. His launch stream opened with more than a hundred thousand people already waiting, and the first hour delivered exactly the beats the trailers promised: the story opening, Jason and Lucia, and the first drive into Vice City.'
+      },
+      { type: 'heading', text: 'Watch his GTA VI launch stream' },
+      {
+        type: 'video',
+        videoId: 'LMbea5SozeM',
+        title: 'Welcome to Vice City! GTA 6 LIVE with Mythpat (verified upload from his channel)',
+      },
+      {
+        type: 'paragraph',
+        text: 'The video above is the verified launch upload from Mythpat\'s own channel, checked before embedding. After launch he continued the game as a numbered episode series on the same channel, working through the chapters with his usual mix of story play and comedy.'
+      },
+      { type: 'heading', text: 'How the game felt to him' },
+      {
+        type: 'paragraph',
+        text: 'Mythpat played the opening like a man who had waited twelve years for it: nervous hands on the intro, shock at the live viewer count, then a slow dissolve into his normal commentary style as Jason and Lucia\'s story got going. His episode series since launch has become one of the most-watched Hindi GTA VI walkthroughs, with Chapter 1\'s heist-gone-wrong and the move to Vice City as early highlights.'
+      },
+      { type: 'heading', text: 'What his playthrough covered' },
+      {
+        type: 'list',
+        items: [
+          'Missions: the story from the very beginning, then a numbered episode series covering Chapter 1 and into Chapter 2, including the house and arrest beats.',
+          'Characters: Jason and Lucia as a double act, with Mythpat narrating both perspectives for his audience.',
+          'Map: the early-game regions first, then Vice City as the story moved there, with supercar and full-map exploration streams alongside the story.',
+          'Vehicles: rare supercar steals and a dedicated map-and-supercars exploration stream early in his coverage.',
+        ],
+      },
+      { type: 'heading', text: 'What the numbers mean' },
+      {
+        type: 'paragraph',
+        text: 'The 15.7 million figure from Streams Charts counts views on his launch-window uploads, not simultaneous live viewers. His launch stream and his later episode series are separate uploads, so the total reflects everything published in the launch window.'
+      },
+      {
+        type: 'paragraph',
+        text: 'Source: Streams Charts, GTA 6 most-viewed YouTube streams tracking, November 2026; video ID verified against the Mythpat channel.'
+      },
+    ],
+    fields: {
+      realName: 'Mithilesh Patankar',
+      channel: 'Mythpat on YouTube',
+      country: 'India',
+      launchViews: 'About 15.7 million launch-stream views (Streams Charts)',
+      language: 'Hindi',
+      streamStyle: 'Launch stream plus an episodic story series',
+    },
+    related_slugs: ['gta-6-streamer-directory', 'carryminati', 'vice-city', 'gta-6-missions-list'],
+  },
+  {
+    slug: 'ducky-reloaded',
+    category: 'streamers',
+    title: 'Ducky Reloaded GTA 6 Stream: The Pakistani Launch Marathon',
+    seo_title: 'Ducky Reloaded GTA 6 Stream – Marathon Launch Stream Parts 1-3',
+    meta_description:
+      'Ducky Reloaded\'s GTA 6 marathon launch stream explained: his verified Part 1 video, the multi-part structure, and why his numbers are counted differently from other creators.',
+    excerpt:
+      'Saad ur Rehman played GTA VI live for the marathon launch in a multi-part stream, with Part 1 alone running over eleven and a half hours.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_Beach_landscape.0419q._86ukpt.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI artwork of Jason and Lucia on the beach, used for the Ducky Reloaded GTA 6 stream profile.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Ducky Reloaded (Saad ur Rehman) welcomed Pakistan\'s GTA VI audience with a marathon launch stream titled Playing GTA 6 for the First Time, published in parts on his channel. Part 1 alone runs roughly 11 hours 35 minutes, and Streams Charts credit it with about 3.7 million views. Important context: because his marathon was published as multiple parts, his figures are not directly comparable to single-video creators under the same ranking methodology.'
+      },
+      { type: 'heading', text: 'Watch his GTA VI marathon stream, Part 1' },
+      {
+        type: 'video',
+        videoId: 'XuYm5c0Xfs4',
+        title: 'Playing GTA 6 for the First Time, Marathon Launch Stream Part 1 (verified upload)',
+      },
+      {
+        type: 'paragraph',
+        text: 'The video above is the verified Part 1 upload from the Ducky Reloaded channel, checked before embedding. Parts 2 and 3 continue the same marathon on the same channel, so the full launch session is watchable in order without leaving this page structure.'
+      },
+      { type: 'heading', text: 'How the game felt to him' },
+      {
+        type: 'paragraph',
+        text: 'Ducky\'s launch session was pure first-time energy for a Punjabi- and Urdu-speaking audience: joking with chat about restarting missions, hunting ATMs to figure out the money system, stealing cars on a whim, and asking chat to pick his radio music. His stream showed the early chapters the way most players actually experience them, slowly, with the map guide as a lifeline.'
+      },
+      { type: 'heading', text: 'What his playthrough covered' },
+      {
+        type: 'list',
+        items: [
+          'Missions: the opening chapters played live across the marathon parts, with chat steering the pace between story missions.',
+          'Characters: Jason\'s early game first, with Lucia\'s story beats landing during the later parts of the marathon.',
+          'Map: slow, deliberate exploration, with Ducky deliberately roaming between missions rather than rushing the story.',
+          'Vehicles: street steals and the game\'s ATM and money systems tested live on camera.',
+        ],
+      },
+      { type: 'heading', text: 'What the numbers mean, honestly' },
+      {
+        type: 'paragraph',
+        text: 'The 3.7 million figure describes views on Part 1 of the marathon, per Streams Charts\' tracking, with later parts adding more on top. Because his coverage is split across several long parts, comparing his totals head-to-head with single-video creators is not methodologically fair, and this page deliberately does not rank him against them.'
+      },
+      {
+        type: 'paragraph',
+        text: 'Source: Streams Charts, GTA 6 most-viewed YouTube streams tracking, November 2026; video ID verified against the Ducky Reloaded channel.'
+      },
+    ],
+    fields: {
+      realName: 'Saad ur Rehman',
+      channel: 'Ducky Reloaded on YouTube',
+      country: 'Pakistan',
+      launchViews: 'About 3.7 million on Part 1 (multi-part marathon)',
+      language: 'Urdu and Punjabi',
+      streamStyle: 'Multi-part launch marathon, 11+ hour Part 1',
+    },
+    related_slugs: ['gta-6-streamer-directory', 'carryminati', 'gta-6-money-guide', 'gta-6-map-overview'],
+  },
+  {
+    slug: 'windah-basudara',
+    category: 'streamers',
+    title: 'Windah Basudara GTA 6 Stream: Indonesia\'s Launch Favorite',
+    seo_title: 'Windah Basudara GTA 6 Stream – Indonesian Launch Streams & Series',
+    meta_description:
+      'Windah Basudara\'s GTA 6 streams explained: his verified GTA VI gameplay video, the Indonesian daily episode series, and what his 11.9 million launch views count.',
+    excerpt:
+      'Windah Basudara turned GTA VI into a daily Indonesian episode series across three launch-window streams that together reached about 18.5 million views.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Grassrivers_07.0txitddjiq5o1.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI Grassrivers wetlands artwork, used for the Windah Basudara GTA 6 stream profile.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Windah Basudara is Indonesia\'s biggest GTA VI streamer, and his launch-window coverage reached about 11.9 million views on Streams Charts\' tracking, with three combined streams totaling roughly 18.5 million. His format is a numbered gameplay series: each episode advances the story a little further, with episode titles that read like chapter names, from meeting Bigfoot in the wetlands to finally arriving in Vice City.'
+      },
+      { type: 'heading', text: 'Watch his GTA VI gameplay series' },
+      {
+        type: 'video',
+        videoId: 'QSPPyA1736U',
+        title: 'Windah Basudara GTA 6 gameplay (verified upload from his channel)',
+      },
+      {
+        type: 'paragraph',
+        text: 'The video above is a verified GTA VI gameplay upload from the Windah Basudara channel, checked before embedding. His pre-launch hype stream and the full numbered series (episodes 1 through 17 and counting) sit on the same channel, making his the most complete Indonesian-language GTA VI archive among the creators tracked.'
+      },
+      { type: 'heading', text: 'How the game felt to him' },
+      {
+        type: 'paragraph',
+        text: 'Windah played GTA VI as a completionist-in-progress: carefully looting, hunting mysteries and Easter eggs, recovering from stream dropouts, and celebrating the small stuff, like finding a shirt that references GTA Vice City\'s Tommy Vercetti. His chat culture is famously wholesome, and his streams tell a running story of their own, from 30 FPS settings worries to a 60 FPS upgrade mid-series.'
+      },
+      { type: 'heading', text: 'What his playthrough covered' },
+      {
+        type: 'list',
+        items: [
+          'Missions: a long story run through the numbered episodes, from the early chapters through bank robberies and into later chapters.',
+          'Characters: Jason and Lucia\'s partnership, with his audience emotionally invested in every rescue-the-other beat.',
+          'Map: the wetlands and early regions first, then the long-awaited Vice City arrival episode, one of his biggest uploads.',
+          'Vehicles: car swaps, classic car finds, and a stream dedicated to finding the game\'s best-looking rides.',
+        ],
+      },
+      { type: 'heading', text: 'What the numbers mean' },
+      {
+        type: 'paragraph',
+        text: 'The 11.9 million launch figure and the 18.5 million three-stream combined figure both count views on recording uploads, per Streams Charts, not concurrent live viewers. His series has kept growing well past the launch window, so current totals on his channel are higher.'
+      },
+      {
+        type: 'paragraph',
+        text: 'Source: Streams Charts, GTA 6 most-viewed YouTube streams tracking, November 2026; video ID verified against the Windah Basudara channel.'
+      },
+    ],
+    fields: {
+      realName: 'Windah Basudara',
+      channel: 'Windah Basudara on YouTube',
+      country: 'Indonesia',
+      launchViews: 'About 11.9 million launch-stream views (Streams Charts)',
+      language: 'Indonesian',
+      streamStyle: 'Numbered daily episode series, completionist pace',
+    },
+    related_slugs: ['gta-6-streamer-directory', 'gta-6-easter-eggs', 'grassrivers', 'vice-city'],
+  },
+  {
+    slug: 'gameplayrj',
+    category: 'streamers',
+    title: 'Gameplayrj GTA 6 Stream: The Brazilian All-Day Launch',
+    seo_title: 'Gameplayrj GTA 6 Stream – Brazilian Launch Stream AO VIVO',
+    meta_description:
+      'Gameplayrj\'s GTA 6 launch stream explained: his verified GTA 6 O DIA TODO video, the Portuguese all-day marathon, and what his 10 million launch views count.',
+    excerpt:
+      'Davy Jones of Gameplayrj played GTA VI live all day for a Brazilian audience, with 200,000 concurrent viewers at peak during the launch stream.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Official_Cover_Art_landscape.12.uu2irr.2_a.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI cover artwork, used for the Gameplayrj GTA 6 stream profile.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Gameplayrj (Davy Jones) ran one of the biggest GTA VI launches in the world, in Portuguese. His launch-day stream GTA 6 O DIA TODO reached about 3.5 million views on its own, and Streams Charts credit his launch-window uploads with about 10 million overall, a top-ten position among all tracked creators.'
+      },
+      { type: 'heading', text: 'Watch his GTA VI launch stream' },
+      {
+        type: 'video',
+        videoId: 'czLjal_UA9Q',
+        title: 'GTA 6 O DIA TODO, Gameplayrj launch stream (verified upload)',
+      },
+      {
+        type: 'paragraph',
+        text: 'The video above is the verified launch upload from the Gameplayrj channel, checked before embedding. His channel continued with GTA VI story streams, armored-vehicle tests, and 100% progress runs after launch, all in Portuguese.'
+      },
+      { type: 'heading', text: 'How the game felt to him' },
+      {
+        type: 'paragraph',
+        text: 'His launch stream opened with a historic-day monologue, 14,000 people already in the room before the game even started and roughly 200,000 watching at peak across platforms once it did. The early hours were spent the way most Brazilian viewers wanted: taking the story from zero, testing the map\'s limits, and marveling at the water and the day-night cycle that takes visibly longer than GTA V\'s.'
+      },
+      { type: 'heading', text: 'What his playthrough covered' },
+      {
+        type: 'list',
+        items: [
+          'Missions: the story from the very start on launch day, then continued story streams through later chapters.',
+          'Characters: Jason and Lucia\'s opening story, narrated for a Portuguese-speaking audience.',
+          'Map: the early-game region first, with map-limit testing and water exploration in the launch hours.',
+          'Vehicles: a armored-vehicle test stream and a 100%-progress run featuring the game\'s rarer cars.',
+        ],
+      },
+      { type: 'heading', text: 'What the numbers mean' },
+      {
+        type: 'paragraph',
+        text: 'The 10 million figure from Streams Charts counts views on his launch-window uploads, not simultaneous live viewers. His peak concurrency of roughly 200,000 during the launch stream is a separate, one-moment measurement.'
+      },
+      {
+        type: 'paragraph',
+        text: 'Source: Streams Charts, GTA 6 most-viewed YouTube streams tracking, November 2026; video ID verified against the Gameplayrj channel.'
+      },
+    ],
+    fields: {
+      realName: 'Davy Jones',
+      channel: 'Gameplayrj on YouTube',
+      country: 'Brazil',
+      launchViews: 'About 10 million launch-stream views (Streams Charts)',
+      language: 'Portuguese',
+      streamStyle: 'All-day launch marathon, story-first',
+    },
+    related_slugs: ['gta-6-streamer-directory', 'paulinho-o-loko', 'gta-6-map-overview', 'gta-6-missions-list'],
+  },
+  {
+    slug: 'typical-gamer',
+    category: 'streamers',
+    title: 'Typical Gamer GTA 6 Stream: Early Access, Free Roam & Stunts',
+    seo_title: 'Typical Gamer GTA 6 Stream – Early Access Free Roam & World Firsts',
+    meta_description:
+      'Typical Gamer\'s GTA 6 streams explained: his verified early-access free roam video, the world-first stunts, and what his 7.1 million launch views actually count.',
+    excerpt:
+      'Andre Rebelo used early access to be among the first in the world inside GTA VI, then chased world-first stunts across a 22-million-view GTA VI catalog.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/GTAVI_An_Extended_Look_poster.0ijbsha5fo1te.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI An Extended Look artwork, used for the Typical Gamer GTA 6 stream profile.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Typical Gamer (Andre Rebelo) treated the GTA VI launch as a speedrun to world firsts. Streams Charts credit his launch-window uploads with about 7.1 million views, and his wider GTA VI catalog sits around 22 million once Shorts and later uploads are included. His signature moments came from early access: flying, free roaming, and claiming world-first stunts while the rest of the world was still in the intro.'
+      },
+      { type: 'heading', text: 'Watch his GTA VI early access stream' },
+      {
+        type: 'video',
+        videoId: '3QjXNSf6keg',
+        title: 'GTA 6 early access free roam gameplay live, Typical Gamer (verified upload)',
+      },
+      {
+        type: 'paragraph',
+        text: 'The video above is the verified early-access upload from the Typical Gamer channel, checked before embedding. His launch-week schedule continued with a first-plane stunt Short, a beating-the-game stream, and daily free roam sessions on the same channel.'
+      },
+      { type: 'heading', text: 'How the game felt to him' },
+      {
+        type: 'paragraph',
+        text: 'His early-access sessions doubled as a technical review for his audience: graphics described as phenomenal, driving that responds well, and a map he estimates at roughly 2.5 times GTA 5\'s size based on his own traversal. He also flagged the things chat cared about, cops that stay on you, cars that flip convincingly, and a GPS good enough to trust at speed.'
+      },
+      { type: 'heading', text: 'What his playthrough covered' },
+      {
+        type: 'list',
+        items: [
+          'Missions: early story missions played on PS5 Pro, then a dedicated beating-GTA-6 stream later in launch week.',
+          'Characters: Jason and Lucia\'s early story, with his classic audience-interaction style.',
+          'Map: aggressive early free roam, airport runs, and attempts to reach the military base before the story allowed it.',
+          'Vehicles: the world-first stolen plane stunt, plus car testing across Vice City\'s streets at speed.',
+        ],
+      },
+      { type: 'heading', text: 'What the numbers mean' },
+      {
+        type: 'paragraph',
+        text: 'The 7.1 million launch figure from Streams Charts counts views on his launch-window uploads, not concurrent live viewers. The 22 million catalog figure includes Shorts and post-launch uploads, so the two numbers measure different things and should not be mixed.'
+      },
+      {
+        type: 'paragraph',
+        text: 'Source: Streams Charts, GTA 6 most-viewed YouTube streams tracking, November 2026; video ID verified against the Typical Gamer channel.'
+      },
+    ],
+    fields: {
+      realName: 'Andre Rebelo',
+      channel: 'Typical Gamer on YouTube',
+      country: 'Canada',
+      launchViews: 'About 7.1 million launch-stream views (Streams Charts)',
+      language: 'English',
+      streamStyle: 'Early access, free roam, world-first stunts',
+    },
+    related_slugs: ['gta-6-streamer-directory', 'tgg', 'gta-6-vehicles-list', 'gta-6-map-overview'],
+  },
+  {
+    slug: 'tgg',
+    category: 'streamers',
+    title: 'TGG GTA 6 Coverage: Mission Guides & Mechanics Breakdowns',
+    seo_title: 'TGG GTA 6 – Mission-Focused Guides & Gameplay Breakdowns',
+    meta_description:
+      'TGG\'s GTA 6 coverage explained: the Australian creator\'s mission-focused launch streams, his mechanics and secrets videos, and why no stream video is embedded here.',
+    excerpt:
+      'Marshall, better known as TGG, built the most useful mission-and-mechanics GTA VI archive among the big launch creators, with about 9.3 million launch-window views.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/GTAVI_Trailer2_poster.0cosv-uzbpt91.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI Trailer 2 artwork, used for the TGG GTA 6 coverage profile.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'TGG (Marshall) is the Australian creator players go to when they want to understand GTA VI rather than just watch it. Streams Charts credit his launch-window uploads with about 9.3 million views, and his wider GTA VI catalog, including Shorts, sits around 24.7 million. Where other creators marathoned the story, TGG\'s catalog is built from mission playthroughs, hidden mechanics, and secrets videos that keep getting watched months later.'
+      },
+      { type: 'heading', text: 'No embedded video here, and why' },
+      {
+        type: 'paragraph',
+        text: 'We could not verify one specific launch-stream upload on the TGG channel to embed on this page, and this site does not guess video links. His GTA VI content lives on the TGG channel on YouTube, where his mission walkthroughs and mechanics breakdowns are organized into series playlists.'
+      },
+      { type: 'heading', text: 'What his coverage includes' },
+      {
+        type: 'list',
+        items: [
+          'Missions: full mission walkthroughs, including side-content chains like vehicle-part hunts, with objectives explained rather than just completed.',
+          'Characters: how NPC crews and story characters work mechanically, from mission givers to shop systems.',
+          'Map: region-by-region breakdowns, including free-roam routes and the Shore Drive and Ocean Beach stretches of Vice City.',
+          'Vehicles: hidden gameplay mechanics around stealing, registering, and keeping cars, one of his most-watched topics.',
+        ],
+      },
+      { type: 'heading', text: 'How the game felt to him' },
+      {
+        type: 'paragraph',
+        text: 'TGG\'s launch streams read like a professional testing the game: checking whether pursuits can be escaped by breaking sight, whether cars can be kept, and how the wanted system actually escalates. That testing instinct is why his mechanics videos, like the 30 hidden gameplay mechanics entry that passed 1.9 million views, became reference material for other players.'
+      },
+      { type: 'heading', text: 'What the numbers mean' },
+      {
+        type: 'paragraph',
+        text: 'The 9.3 million launch figure from Streams Charts counts views on his launch-window uploads, not concurrent live viewers, and the 24.7 million catalog figure includes Shorts, so the two are measured differently.'
+      },
+      {
+        type: 'paragraph',
+        text: 'Source: Streams Charts, GTA 6 most-viewed YouTube streams tracking, November 2026; channel verified, no single stream video ID verified for embedding.'
+      },
+    ],
+    fields: {
+      realName: 'Marshall',
+      channel: 'TGG on YouTube',
+      country: 'Australia',
+      launchViews: 'About 9.3 million launch-window views (Streams Charts)',
+      language: 'English',
+      streamStyle: 'Mission walkthroughs, hidden mechanics, secrets',
+    },
+    related_slugs: ['gta-6-streamer-directory', 'typical-gamer', 'gta-6-gameplay-mechanics', 'gta-6-missions-list'],
+  },
+  {
+    slug: 'paulinho-o-loko',
+    category: 'streamers',
+    title: 'PAULINHO O LOKO GTA 6 Stream: Brazilian Launch Coverage',
+    seo_title: 'PAULINHO O LOKO GTA 6 Stream – Portuguese Launch Coverage',
+    meta_description:
+      'PAULINHO O LOKO\'s GTA 6 launch coverage explained: the Brazilian creator\'s launch-window reach of about 7.4 million views, his playthrough style, and his channel.',
+    excerpt:
+      'PAULINHO O LOKO brought GTA VI\'s launch to his Brazilian audience in Portuguese, landing a top-ten spot in the launch-window tracking with about 7.4 million views.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Vice_City_14.0fu8u9jh5hkg7.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI Vice City artwork, used for the PAULINHO O LOKO GTA 6 stream profile.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'PAULINHO O LOKO is one of two Brazilian creators in the launch-window top ten tracked by Streams Charts, with about 7.4 million views on his GTA VI launch uploads. His coverage brought the launch to a Portuguese-speaking audience with the marathon style Brazilian viewers expect: story first, exploration everywhere, and a live room that never really emptied.'
+      },
+      { type: 'heading', text: 'No embedded video here, and why' },
+      {
+        type: 'paragraph',
+        text: 'We could not verify one specific launch-stream upload on the PAULINHO O LOKO channel to embed on this page, and this site does not guess video links. His GTA VI content lives on the PAULINHO O LOKO channel on YouTube.'
+      },
+      { type: 'heading', text: 'What his coverage includes' },
+      {
+        type: 'list',
+        items: [
+          'Missions: the launch-day story run and continued story sessions through the opening chapters.',
+          'Characters: Jason and Lucia\'s story as experienced live with his community.',
+          'Map: Leonida exploration between missions, with Vice City as the centerpiece.',
+          'Vehicles: street steals and launch-day car testing, in the Brazilian streaming tradition.',
+        ],
+      },
+      { type: 'heading', text: 'What the numbers mean' },
+      {
+        type: 'paragraph',
+        text: 'The 7.4 million figure from Streams Charts counts views on launch-window recording uploads, not concurrent live viewers, and sits alongside Gameplayrj\'s 10 million as Brazil\'s launch-window total.'
+      },
+      {
+        type: 'paragraph',
+        text: 'Source: Streams Charts, GTA 6 most-viewed YouTube streams tracking, November 2026; channel verified, no single stream video ID verified for embedding.'
+      },
+    ],
+    fields: {
+      realName: 'Paulinho',
+      channel: 'PAULINHO O LOKO on YouTube',
+      country: 'Brazil',
+      launchViews: 'About 7.4 million launch-window views (Streams Charts)',
+      language: 'Portuguese',
+      streamStyle: 'Launch marathon, story and exploration',
+    },
+    related_slugs: ['gta-6-streamer-directory', 'gameplayrj', 'vice-city', 'gta-6-map-overview'],
+  },
+  {
+    slug: 'djmariio',
+    category: 'streamers',
+    title: 'DjMaRiiO GTA 6 Stream: Spain\'s Launch Window',
+    seo_title: 'DjMaRiiO GTA 6 Stream – Spanish Launch Coverage & Playthrough',
+    meta_description:
+      'DjMaRiiO\'s GTA 6 launch coverage explained: the Spanish creator\'s launch-window reach of about 6.3 million views, his playthrough style, and his channel.',
+    excerpt:
+      'Mario Alonso Sanjurjo, known to millions as DjMaRiiO, carried GTA VI\'s Spanish-language launch with about 6.3 million launch-window views.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_01.0naeahss9-1x6.jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI artwork of Jason and Lucia, used for the DjMaRiiO GTA 6 stream profile.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'DjMaRiiO (Mario Alonso Sanjurjo) is the Spanish-language representative in the launch-window tracking, with about 6.3 million views on his GTA VI uploads according to Streams Charts. Best known for football gaming, he threw himself into the GTA VI launch, and his coverage gave the Spanish-speaking audience one of its biggest release-day rooms.'
+      },
+      { type: 'heading', text: 'No embedded video here, and why' },
+      {
+        type: 'paragraph',
+        text: 'We could not verify one specific launch-stream upload on the DjMaRiiO channel to embed on this page, and this site does not guess video links. His GTA VI content lives on the DjMaRiiO channel on YouTube.'
+      },
+      { type: 'heading', text: 'What his coverage includes' },
+      {
+        type: 'list',
+        items: [
+          'Missions: the opening story chapters played live during the launch window.',
+          'Characters: Jason and Lucia\'s story, commented in Spanish for his long-time audience.',
+          'Map: Vice City and the surrounding state, explored between story missions.',
+          'Vehicles: the launch-day car steals and driving first impressions his chat voted for.',
+        ],
+      },
+      { type: 'heading', text: 'How the game felt to him' },
+      {
+        type: 'paragraph',
+        text: 'For a creator who built his audience on football games, GTA VI\'s launch was a full-format switch, and his launch coverage leaned into that: open-world chaos, story beats, and a chat discovering Vice City together in Spanish.'
+      },
+      { type: 'heading', text: 'What the numbers mean' },
+      {
+        type: 'paragraph',
+        text: 'The 6.3 million figure from Streams Charts counts views on launch-window recording uploads, not concurrent live viewers.'
+      },
+      {
+        type: 'paragraph',
+        text: 'Source: Streams Charts, GTA 6 most-viewed YouTube streams tracking, November 2026; channel verified, no single stream video ID verified for embedding.'
+      },
+    ],
+    fields: {
+      realName: 'Mario Alonso Sanjurjo',
+      channel: 'DjMaRiiO on YouTube',
+      country: 'Spain',
+      launchViews: 'About 6.3 million launch-window views (Streams Charts)',
+      language: 'Spanish',
+      streamStyle: 'Launch-window story sessions',
+    },
+    related_slugs: ['gta-6-streamer-directory', 'vice-city', 'gta-6-story-summary', 'gta-6-missions-list'],
+  },
+  {
+    slug: 'darkviperau',
+    category: 'streamers',
+    title: 'DarkViperAU GTA 6: Analysis, Facts & Launch Coverage',
+    seo_title: 'DarkViperAU GTA 6 – Analysis, Launch Coverage & Facts Videos',
+    meta_description:
+      'DarkViperAU\'s GTA 6 coverage explained: the GTA speedrunner and analyst\'s launch reach of about 3 million views under a different tracking method, and his channel.',
+    excerpt:
+      'Matthew Judge, the GTA V facts and speedrun authority, brought his analysis style to GTA VI\'s launch, with about 3 million tracked views under a different methodology.',
+    image_url:
+      'https://www.rockstargames.com/VI/_next/static/media/Port_Gellhorn_07.053ldlg0m.2r..jpg?akim=1&imdensity=1&imwidth=3840',
+    image_alt:
+      'Official Rockstar Games GTA VI Port Gellhorn artwork, used for the DarkViperAU GTA 6 coverage profile.',
+    body: [
+      {
+        type: 'paragraph',
+        text: 'DarkViperAU (Matthew Judge) spent years becoming the internet\'s most rigorous GTA V analyst, facts-checker, and speedrunner, so his GTA VI launch coverage came with expectations no other creator faced. Streams Charts track about 3 million views on his launch-window uploads, with his wider GTA VI catalog around 20.9 million including Shorts.'
+      },
+      { type: 'heading', text: 'No embedded video here, and why' },
+      {
+        type: 'paragraph',
+        text: 'We could not verify one specific launch-stream upload on the DarkViperAU channel to embed on this page, and this site does not guess video links. His GTA VI content lives on the DarkViperAU channel on YouTube, alongside his famous GTA V mythbusters and facts series.'
+      },
+      { type: 'heading', text: 'What his coverage includes' },
+      {
+        type: 'list',
+        items: [
+          'Missions: story sessions framed the way he frames everything, with mechanics explained precisely rather than dramatized.',
+          'Characters: how GTA VI\'s cast and mission design compare to GTA V\'s, his home turf.',
+          'Map: testing what Leonida does and does not allow, from boundaries to hidden details.',
+          'Vehicles: handling and mechanics observations, delivered as analysis rather than stunts.',
+        ],
+      },
+      { type: 'heading', text: 'What the numbers mean, honestly' },
+      {
+        type: 'paragraph',
+        text: 'The 3 million launch figure and the 20.9 million catalog figure are not the same kind of measurement as the single-launch-stream numbers on other pages: DarkViperAU\'s launch coverage was spread across a marathon, Shorts, and analysis uploads, so comparing him head-to-head with single-stream creators is not methodologically fair. This page deliberately does not rank him against them.'
+      },
+      {
+        type: 'paragraph',
+        text: 'Source: Streams Charts, GTA 6 most-viewed YouTube streams tracking, November 2026; channel verified, no single stream video ID verified for embedding.'
+      },
+    ],
+    fields: {
+      realName: 'Matthew Judge',
+      channel: 'DarkViperAU on YouTube',
+      country: 'Australia',
+      launchViews: 'About 3 million tracked views, different methodology',
+      language: 'English',
+      streamStyle: 'Analysis, facts videos, Shorts',
+    },
+    related_slugs: ['gta-6-streamer-directory', 'tgg', 'gta-6-gameplay-mechanics', 'gta-6-vs-gta-5'],
   },
 
   // ============ COMPARISONS ============

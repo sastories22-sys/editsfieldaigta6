@@ -13,6 +13,7 @@ export default function SiteHeader() {
     { href: '/category/locations', label: 'Map' },
     { href: '/category/guides', label: 'Guides' },
     { href: '/category/cheats', label: 'Cheats' },
+    { href: '/category/streamers', label: 'Streamers' },
     { href: '/category/articles', label: 'Articles' },
   ];
 

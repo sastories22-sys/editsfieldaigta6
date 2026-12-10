@@ -135,6 +135,26 @@ function BodyBlockView({
           </table>
         </div>
       );
+    case 'video':
+      return (
+        <div className="overflow-hidden rounded-2xl border border-white/10 bg-ink-900">
+          <div className="relative w-full pt-[56.25%]">
+            <iframe
+              src={`https://www.youtube-nocookie.com/embed/${encodeURIComponent(block.videoId)}`}
+              title={block.title}
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+              referrerPolicy="strict-origin-when-cross-origin"
+              className="absolute inset-0 h-full w-full"
+            />
+          </div>
+          <p className="px-4 py-3 text-sm text-sand-400">
+            {block.title} — plays directly on this page. Watch on YouTube is always available
+            from the player for the creator&apos;s channel.
+          </p>
+        </div>
+      );
     default:
       return null;
   }
