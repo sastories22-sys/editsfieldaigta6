@@ -1,0 +1,19 @@
+INSERT INTO entries (slug, category, title, seo_title, meta_description, excerpt, image_url, image_alt, body, fields, related_slugs, status, quality_checklist, featured, sort_order, published_at)
+VALUES (
+  'darkviperau',
+  'streamers',
+  'DarkViperAU GTA 6: Analysis, Facts & Launch Coverage',
+  'DarkViperAU GTA 6 – Analysis, Launch Coverage & Facts Videos',
+  'DarkViperAU''s GTA 6 coverage explained: the GTA speedrunner and analyst''s launch reach of about 3 million views under a different tracking method, and his channel.',
+  'Matthew Judge, the GTA V facts and speedrun authority, brought his analysis style to GTA VI''s launch, with about 3 million tracked views under a different methodology.',
+  'https://www.rockstargames.com/VI/_next/static/media/Port_Gellhorn_07.053ldlg0m.2r..jpg?akim=1&imdensity=1&imwidth=3840',
+  'Official Rockstar Games GTA VI Port Gellhorn artwork, used for the DarkViperAU GTA 6 coverage profile.',
+  '[{"type":"paragraph","text":"DarkViperAU (Matthew Judge) spent years becoming the internet''s most rigorous GTA V analyst, facts-checker, and speedrunner, so his GTA VI launch coverage came with expectations no other creator faced. Streams Charts track about 3 million views on his launch-window uploads, with his wider GTA VI catalog around 20.9 million including Shorts."},{"type":"heading","text":"No embedded video here, and why"},{"type":"paragraph","text":"We could not verify one specific launch-stream upload on the DarkViperAU channel to embed on this page, and this site does not guess video links. His GTA VI content lives on the DarkViperAU channel on YouTube, alongside his famous GTA V mythbusters and facts series."},{"type":"heading","text":"What his coverage includes"},{"type":"list","items":["Missions: story sessions framed the way he frames everything, with mechanics explained precisely rather than dramatized.","Characters: how GTA VI''s cast and mission design compare to GTA V''s, his home turf.","Map: testing what Leonida does and does not allow, from boundaries to hidden details.","Vehicles: handling and mechanics observations, delivered as analysis rather than stunts."]},{"type":"heading","text":"What the numbers mean, honestly"},{"type":"paragraph","text":"The 3 million launch figure and the 20.9 million catalog figure are not the same kind of measurement as the single-launch-stream numbers on other pages: DarkViperAU''s launch coverage was spread across a marathon, Shorts, and analysis uploads, so comparing him head-to-head with single-stream creators is not methodologically fair. This page deliberately does not rank him against them."},{"type":"paragraph","text":"Source: Streams Charts, GTA 6 most-viewed YouTube streams tracking, November 2026; channel verified, no single stream video ID verified for embedding."}]'::jsonb,
+  '{"realName":"Matthew Judge","channel":"DarkViperAU on YouTube","country":"Australia","launchViews":"About 3 million tracked views, different methodology","language":"English","streamStyle":"Analysis, facts videos, Shorts"}'::jsonb,
+  ARRAY['gta-6-streamer-directory','tgg','gta-6-gameplay-mechanics','gta-6-vs-gta-5']::text[],
+  'published',
+  '{"original":true,"introduction":true,"detailed":true,"sources":true,"images":true,"accurate":true,"uniqueMeta":true,"internalLinks":true,"mobileReady":true,"beyondElsewhere":true}'::jsonb,
+  false,
+  47,
+  now())
+ON CONFLICT (slug) DO UPDATE SET category=EXCLUDED.category, title=EXCLUDED.title, seo_title=EXCLUDED.seo_title, meta_description=EXCLUDED.meta_description, excerpt=EXCLUDED.excerpt, image_url=EXCLUDED.image_url, image_alt=EXCLUDED.image_alt, body=EXCLUDED.body, fields=EXCLUDED.fields, related_slugs=EXCLUDED.related_slugs, status=EXCLUDED.status, quality_checklist=EXCLUDED.quality_checklist, featured=EXCLUDED.featured, sort_order=EXCLUDED.sort_order, updated_at=now();
