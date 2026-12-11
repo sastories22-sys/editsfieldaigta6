@@ -6,6 +6,10 @@ import EntryPage from '@/pages/EntryPage';
 import SearchPage from '@/pages/SearchPage';
 import AdminPage from '@/pages/AdminPage';
 import NotFoundPage from '@/pages/NotFoundPage';
+import LegalPage from '@/pages/LegalPage';
+import PrivacyPolicyPage from '@/pages/PrivacyPolicyPage';
+import TermsOfUsePage from '@/pages/TermsOfUsePage';
+import DisclaimerPage from '@/pages/DisclaimerPage';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import ScrollToTop from '@/components/ScrollToTop';
@@ -40,7 +44,10 @@ function useSeo(title: string, description: string, path: string) {
     setMeta('property', 'og:description', description);
     setMeta('property', 'og:site_name', SITE_NAME);
     setMeta('property', 'og:type', 'website');
+    setMeta('property', 'og:url', `https://editsfieldai.com${path}`);
     setMeta('name', 'twitter:card', 'summary_large_image');
+    setMeta('name', 'twitter:title', title);
+    setMeta('name', 'twitter:description', description);
     setCanonical(path);
   }, [title, description, path]);
 }
@@ -60,6 +67,10 @@ function App() {
           <Route path="/category/:category" element={<CategoryPage />} />
           <Route path="/entry/:slug" element={<EntryPage />} />
           <Route path="/search" element={<SearchPage />} />
+          <Route path="/legal" element={<LegalPage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+          <Route path="/terms-of-use" element={<TermsOfUsePage />} />
+          <Route path="/disclaimer" element={<DisclaimerPage />} />
           <Route path="/admin" element={<AdminPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>

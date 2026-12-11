@@ -17,6 +17,7 @@ export function OrganizationJsonLd() {
       data={{
         '@context': 'https://schema.org',
         '@type': 'Organization',
+        '@id': 'https://editsfieldai.com#organization',
         name: 'EditSFieldAI',
         url: 'https://editsfieldai.com',
         description:
@@ -32,6 +33,7 @@ export function WebSiteJsonLd() {
       data={{
         '@context': 'https://schema.org',
         '@type': 'WebSite',
+        '@id': 'https://editsfieldai.com#website',
         name: 'EditSFieldAI',
         url: 'https://editsfieldai.com',
         potentialAction: {
@@ -56,6 +58,31 @@ export function BreadcrumbJsonLd({ items }: { items: { label: string; href?: str
           name: item.label,
           ...(item.href ? { item: `https://editsfieldai.com${item.href}` } : {}),
         })),
+      }}
+    />
+  );
+}
+
+export function WebPageJsonLd({
+  title,
+  description,
+  path,
+}: {
+  title: string;
+  description: string;
+  path: string;
+}) {
+  return (
+    <JsonLdScript
+      data={{
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        name: title,
+        description,
+        url: `https://editsfieldai.com${path}`,
+        inLanguage: 'en-US',
+        isPartOf: { '@id': 'https://editsfieldai.com#website' },
+        publisher: { '@id': 'https://editsfieldai.com#organization' },
       }}
     />
   );

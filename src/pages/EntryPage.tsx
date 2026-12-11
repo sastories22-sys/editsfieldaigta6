@@ -38,9 +38,9 @@ const topicImages: Array<{ keywords: string[]; url: string }> = [
   },
 ];
 
-function imageForTopic(text: string, fallback?: string | null) {
+function imageForTopic(text: string, fallback?: string | null): string | undefined {
   const normalized = text.toLowerCase();
-  return topicImages.find(({ keywords }) => keywords.some((keyword) => normalized.includes(keyword)))?.url ?? fallback;
+  return topicImages.find(({ keywords }) => keywords.some((keyword) => normalized.includes(keyword)))?.url ?? fallback ?? undefined;
 }
 
 function BodyBlockView({

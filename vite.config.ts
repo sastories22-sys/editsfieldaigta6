@@ -17,6 +17,10 @@ function sitemapPlugin() {
         { loc: `${BASE_URL}/`, priority: '1.0' },
         ...CATEGORIES.map((c) => ({ loc: `${BASE_URL}${c.href}`, priority: '0.8' })),
         ...published.map((e) => ({ loc: `${BASE_URL}/entry/${e.slug}`, priority: '0.6' })),
+        { loc: `${BASE_URL}/legal`, priority: '0.4' },
+        { loc: `${BASE_URL}/privacy-policy`, priority: '0.4' },
+        { loc: `${BASE_URL}/terms-of-use`, priority: '0.4' },
+        { loc: `${BASE_URL}/disclaimer`, priority: '0.4' },
         { loc: `${BASE_URL}/search`, priority: '0.3' },
       ];
       const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
