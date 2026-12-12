@@ -49,6 +49,11 @@ export default function AdminPage() {
   async function updateEntry(slug: string, patch: Partial<DbEntry>) {
     setSavingId(slug);
     setNotice(null);
+    if (!supabase) {
+      setSavingId(null);
+      setError('The editorial database is not configured for this deployment.');
+      return;
+    }
     const { error: err } = await supabase.from('entries').update(patch).eq('slug', slug);
     setSavingId(null);
     if (err) {

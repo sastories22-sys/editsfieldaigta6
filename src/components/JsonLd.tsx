@@ -1,3 +1,5 @@
+const SITE_URL = 'https://editsfieldai.online';
+
 interface JsonLdProps {
   data: Record<string, unknown>;
 }
@@ -17,9 +19,9 @@ export function OrganizationJsonLd() {
       data={{
         '@context': 'https://schema.org',
         '@type': 'Organization',
-        '@id': 'https://editsfieldai.com#organization',
+        '@id': `${SITE_URL}#organization`,
         name: 'EditSFieldAI',
-        url: 'https://editsfieldai.com',
+        url: SITE_URL,
         description:
           'An independent Grand Theft Auto VI knowledge base covering characters, missions, vehicles, locations, guides, and gameplay information.',
       }}
@@ -33,12 +35,12 @@ export function WebSiteJsonLd() {
       data={{
         '@context': 'https://schema.org',
         '@type': 'WebSite',
-        '@id': 'https://editsfieldai.com#website',
+        '@id': `${SITE_URL}#website`,
         name: 'EditSFieldAI',
-        url: 'https://editsfieldai.com',
+        url: SITE_URL,
         potentialAction: {
           '@type': 'SearchAction',
-          target: 'https://editsfieldai.com/search?q={search_term_string}',
+          target: `${SITE_URL}/search?q={search_term_string}`,
           'query-input': 'required name=search_term_string',
         },
       }}
@@ -56,7 +58,7 @@ export function BreadcrumbJsonLd({ items }: { items: { label: string; href?: str
           '@type': 'ListItem',
           position: i + 1,
           name: item.label,
-          ...(item.href ? { item: `https://editsfieldai.com${item.href}` } : {}),
+          ...(item.href ? { item: `${SITE_URL}${item.href}` } : {}),
         })),
       }}
     />
@@ -79,10 +81,10 @@ export function WebPageJsonLd({
         '@type': 'WebPage',
         name: title,
         description,
-        url: `https://editsfieldai.com${path}`,
+        url: `${SITE_URL}${path}`,
         inLanguage: 'en-US',
-        isPartOf: { '@id': 'https://editsfieldai.com#website' },
-        publisher: { '@id': 'https://editsfieldai.com#organization' },
+        isPartOf: { '@id': `${SITE_URL}#website` },
+        publisher: { '@id': `${SITE_URL}#organization` },
       }}
     />
   );
@@ -106,7 +108,7 @@ export function ArticleJsonLd({
         '@type': 'Article',
         headline: title,
         description,
-        mainEntityOfPage: `https://editsfieldai.com/entry/${slug}`,
+        mainEntityOfPage: `${SITE_URL}/entry/${slug}`,
         articleSection: category,
         author: { '@type': 'Organization', name: 'EditSFieldAI' },
         publisher: { '@type': 'Organization', name: 'EditSFieldAI' },

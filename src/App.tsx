@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Routes, Route, useLocation } from 'react-router-dom';
+import { Routes, Route } from 'react-router-dom';
 import HomePage from '@/pages/HomePage';
 import CategoryPage from '@/pages/CategoryPage';
 import EntryPage from '@/pages/EntryPage';
@@ -13,6 +13,7 @@ import DisclaimerPage from '@/pages/DisclaimerPage';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import ScrollToTop from '@/components/ScrollToTop';
+import CookieConsent from '@/components/CookieConsent';
 
 function setMeta(attr: 'name' | 'property', key: string, content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);
@@ -24,6 +25,8 @@ function setMeta(attr: 'name' | 'property', key: string, content: string) {
   el.setAttribute('content', content);
 }
 
+const SITE_URL = 'https://editsfieldai.online';
+
 function setCanonical(path: string) {
   let el = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
   if (!el) {
@@ -31,7 +34,7 @@ function setCanonical(path: string) {
     el.rel = 'canonical';
     document.head.appendChild(el);
   }
-  el.href = `https://editsfieldai.com${path}`;
+  el.href = `${SITE_URL}${path}`;
 }
 
 const SITE_NAME = 'EditSFieldAI';
@@ -44,7 +47,7 @@ function useSeo(title: string, description: string, path: string) {
     setMeta('property', 'og:description', description);
     setMeta('property', 'og:site_name', SITE_NAME);
     setMeta('property', 'og:type', 'website');
-    setMeta('property', 'og:url', `https://editsfieldai.com${path}`);
+    setMeta('property', 'og:url', `${SITE_URL}${path}`);
     setMeta('name', 'twitter:card', 'summary_large_image');
     setMeta('name', 'twitter:title', title);
     setMeta('name', 'twitter:description', description);
@@ -56,7 +59,6 @@ export { useSeo };
 export { SITE_NAME };
 
 function App() {
-  const location = useLocation();
   return (
     <div className="min-h-screen bg-ink-950 text-sand-50 flex flex-col">
       <SiteHeader />
@@ -76,6 +78,7 @@ function App() {
         </Routes>
       </main>
       <SiteFooter />
+      <CookieConsent />
     </div>
   );
 }

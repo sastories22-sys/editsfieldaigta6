@@ -1,13 +1,29 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Search, Menu, X, Database } from 'lucide-react';
-import { SEARCH_NAV_LINK, SITE_NAV_LINKS } from '@/lib/navigation';
+import { LEGAL_NAV_LINKS, SEARCH_NAV_LINK, SITE_NAV_LINKS } from '@/lib/navigation';
 
 export default function SiteHeader() {
   const [open, setOpen] = useState(false);
 
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-ink-950/90 backdrop-blur supports-[backdrop-filter]:bg-ink-950/75">
+      <div className="border-b border-white/10 bg-ink-900/80">
+        <nav
+          className="mx-auto flex max-w-7xl flex-wrap items-center justify-end gap-x-4 gap-y-1 px-4 py-2 sm:px-6 lg:px-8"
+          aria-label="Legal navigation"
+        >
+          {LEGAL_NAV_LINKS.map((link) => (
+            <Link
+              key={link.href}
+              to={link.href}
+              className="text-xs font-medium text-sand-400 transition-colors hover:text-miami-300"
+            >
+              {link.label}
+            </Link>
+          ))}
+        </nav>
+      </div>
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between gap-4">
           <Link to="/" className="flex shrink-0 items-center gap-2.5" aria-label="EditSFieldAI home">

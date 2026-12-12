@@ -8,6 +8,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ArticleJsonLd } from '@/components/JsonLd';
 import { categoryOf } from '@/lib/categories';
 import type { BodyBlock } from '@/data/seed';
+import { COOKIE_CONSENT_EVENT, COOKIE_CONSENT_KEY } from '@/components/CookieConsent';
 import { fetchEntry, fetchRelated, type DbEntry } from '@/lib/supabase';
 import { useSeo } from '@/App';
 
@@ -52,7 +53,15 @@ function BodyBlockView({
   imageUrl?: string | null;
   imageAlt: string;
 }) {
+  const [cookieChoice, setCookieChoice] = useState<string | null>(null);
   const itemImageAlt = `Related artwork for ${imageAlt}`;
+
+  useEffect(() => {
+    const syncChoice = () => setCookieChoice(localStorage.getItem(COOKIE_CONSENT_KEY));
+    syncChoice();
+    window.addEventListener(COOKIE_CONSENT_EVENT, syncChoice);
+    return () => window.removeEventListener(COOKIE_CONSENT_EVENT, syncChoice);
+  }, []);
 
   switch (block.type) {
     case 'paragraph':
@@ -136,7 +145,7 @@ function BodyBlockView({
         </div>
       );
     case 'video':
-      return (
+      return cookieChoice === 'accepted' ? (
         <div className="overflow-hidden rounded-2xl border border-white/10 bg-ink-900">
           <div className="relative w-full pt-[56.25%]">
             <iframe
@@ -150,8 +159,15 @@ function BodyBlockView({
             />
           </div>
           <p className="px-4 py-3 text-sm text-sand-400">
-            {block.title} — plays directly on this page. Watch on YouTube is always available
-            from the player for the creator&apos;s channel.
+            {block.title} — plays directly on this page.
+          </p>
+        </div>
+      ) : (
+        <div className="rounded-2xl border border-miami-400/25 bg-miami-400/5 p-6">
+          <h3 className="text-base font-semibold text-white">Optional video cookies are disabled</h3>
+          <p className="mt-2 text-sm leading-relaxed text-sand-300">
+            Accept optional cookies in the banner to load this verified YouTube video directly on
+            the page. Your choice only controls optional embedded media.
           </p>
         </div>
       );

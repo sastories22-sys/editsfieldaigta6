@@ -8,7 +8,7 @@ export default function TermsOfUsePage() {
     <LegalPageLayout title="Terms of Use" description={description} path="/terms-of-use">
       <LegalSection title="Welcome to EditSFieldAI">
         <p>
-          These Terms of Use apply to editsfieldai.com, an independent informational guide to Grand
+          These Terms of Use apply to editsfieldai.online, an independent informational guide to Grand
           Theft Auto VI. By accessing or using the site, you agree to these terms. If you do not agree
           with them, please stop using the site.
         </p>

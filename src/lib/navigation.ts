@@ -15,6 +15,13 @@ export const SITE_NAV_LINKS: SiteNavLink[] = [
   { href: '/legal', label: 'Legal' },
 ];
 
+export const LEGAL_NAV_LINKS: SiteNavLink[] = [
+  { href: '/legal', label: 'Legal Information' },
+  { href: '/privacy-policy', label: 'Privacy Policy' },
+  { href: '/terms-of-use', label: 'Terms of Use' },
+  { href: '/disclaimer', label: 'Disclaimer' },
+];
+
 export const SEARCH_NAV_LINK: SiteNavLink = {
   href: '/search',
   label: 'Search the database',

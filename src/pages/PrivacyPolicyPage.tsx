@@ -10,7 +10,7 @@ export default function PrivacyPolicyPage() {
         <p>
           This Privacy Policy explains how EditSFieldAI, an independent informational website about
           Grand Theft Auto VI, handles information connected with visitors to the site. It applies to
-          the public pages available at editsfieldai.com and not to websites, apps, platforms, or
+          the public pages available at editsfieldai.online and not to websites, apps, platforms, or
           services operated by other companies.
         </p>
         <p>

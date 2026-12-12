@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Database } from 'lucide-react';
-import { SEARCH_NAV_LINK, SITE_NAV_LINKS } from '@/lib/navigation';
+import { LEGAL_NAV_LINKS, SEARCH_NAV_LINK, SITE_NAV_LINKS } from '@/lib/navigation';
 
 export default function SiteFooter() {
   const year = new Date().getFullYear();
@@ -26,23 +26,42 @@ export default function SiteFooter() {
             </p>
           </div>
 
-          <nav aria-label="Footer navigation">
-            <h2 className="text-sm font-semibold uppercase tracking-wider text-sand-400">
-              Site Navigation
-            </h2>
-            <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2.5 sm:grid-cols-3">
-              {footerLinks.map((link) => (
-                <li key={link.href}>
-                  <Link
-                    to={link.href}
-                    className="text-sm text-sand-300 transition-colors hover:text-miami-300"
-                  >
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
+          <div className="grid gap-8 sm:grid-cols-2">
+            <nav aria-label="Footer navigation">
+              <h2 className="text-sm font-semibold uppercase tracking-wider text-sand-400">
+                Site Navigation
+              </h2>
+              <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2.5">
+                {footerLinks.map((link) => (
+                  <li key={link.href}>
+                    <Link
+                      to={link.href}
+                      className="text-sm text-sand-300 transition-colors hover:text-miami-300"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+            <nav aria-label="Legal navigation">
+              <h2 className="text-sm font-semibold uppercase tracking-wider text-sand-400">
+                Legal
+              </h2>
+              <ul className="mt-4 space-y-2.5">
+                {LEGAL_NAV_LINKS.map((link) => (
+                  <li key={link.href}>
+                    <Link
+                      to={link.href}
+                      className="text-sm text-sand-300 transition-colors hover:text-miami-300"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </div>
         </div>
 
         <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 sm:flex-row sm:items-center">
