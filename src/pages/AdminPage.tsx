@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
-import { CheckSquare, Square, Star, RefreshCw, Save } from 'lucide-react';
+import type { FormEvent } from 'react';
+import { CheckSquare, Square, Star, RefreshCw } from 'lucide-react';
 import { Section } from '@/components/Section';
 import { QUALITY_CHECKLIST_ITEMS } from '@/data/seed';
 import {
@@ -24,6 +25,50 @@ function allChecked(c: Checklist): boolean {
 
 export default function AdminPage() {
   const [entries, setEntries] = useState<DbEntry[]>([]);
+  const [authLoading, setAuthLoading] = useState(true);
+  const [isAdmin, setIsAdmin] = useState(false);
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [authError, setAuthError] = useState<string | null>(null);
+  const [signingIn, setSigningIn] = useState(false);
+
+  useEffect(() => {
+    if (!supabase) {
+      setAuthLoading(false);
+      return;
+    }
+    const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, session) => {
+      const admin = session?.user?.app_metadata?.role === 'admin';
+      setIsAdmin(admin);
+      setAuthError(session && !admin ? 'This account does not have administrator access.' : null);
+      setAuthLoading(false);
+    });
+    supabase.auth.getSession().then(({ data, error }) => {
+      if (error) setAuthError(error.message);
+      const admin = data.session?.user?.app_metadata?.role === 'admin';
+      setIsAdmin(admin);
+      if (data.session && !admin) setAuthError('This account does not have administrator access.');
+      setAuthLoading(false);
+    });
+    return () => subscription.unsubscribe();
+  }, []);
+
+  async function signIn(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (!supabase) return;
+    setSigningIn(true);
+    setAuthError(null);
+    const { error } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
+    if (error) setAuthError(error.message);
+    setSigningIn(false);
+  }
+
+  async function signOut() {
+    if (!supabase) return;
+    await supabase.auth.signOut();
+    setIsAdmin(false);
+    setPassword('');
+  }
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [savingId, setSavingId] = useState<string | null>(null);
@@ -43,8 +88,8 @@ export default function AdminPage() {
   }
 
   useEffect(() => {
-    load();
-  }, []);
+    if (isAdmin) load();
+  }, [isAdmin]);
 
   async function updateEntry(slug: string, patch: Partial<DbEntry>) {
     setSavingId(slug);
@@ -85,6 +130,36 @@ export default function AdminPage() {
     });
   }
 
+  if (authLoading) {
+    return <Section><p className="py-12 text-center text-sm text-sand-300">Checking admin access...</p></Section>;
+  }
+
+  if (!isAdmin) {
+    return (
+      <Section>
+        <div className="mx-auto mt-12 max-w-md rounded-2xl border border-white/10 bg-ink-900/70 p-6">
+          <h1 className="text-2xl font-extrabold text-white">Admin sign in</h1>
+          <p className="mt-2 text-sm text-sand-300">Sign in with an account that has the administrator role.</p>
+          {authError && <p role="alert" className="mt-4 rounded-lg border border-red-400/30 bg-red-500/10 p-3 text-sm text-red-200">{authError}</p>}
+          {!supabase && <p role="alert" className="mt-4 text-sm text-red-200">The authentication service is not configured.</p>}
+          <form onSubmit={signIn} className="mt-5 space-y-4">
+            <label className="block text-sm text-sand-200">
+              Email
+              <input type="email" autoComplete="username" required value={email} onChange={(e) => setEmail(e.target.value)} className="mt-1 w-full rounded-lg border border-white/15 bg-ink-950 px-3 py-2 text-white" />
+            </label>
+            <label className="block text-sm text-sand-200">
+              Password
+              <input type="password" autoComplete="current-password" required value={password} onChange={(e) => setPassword(e.target.value)} className="mt-1 w-full rounded-lg border border-white/15 bg-ink-950 px-3 py-2 text-white" />
+            </label>
+            <button type="submit" disabled={!supabase || signingIn} className="w-full rounded-lg bg-miami-500 px-4 py-2.5 font-semibold text-white disabled:opacity-50">
+              {signingIn ? 'Signing in...' : 'Sign in'}
+            </button>
+          </form>
+        </div>
+      </Section>
+    );
+  }
+
   const publishedCount = entries.filter((e) => e.status === 'published').length;
   const reviewCount = entries.filter((e) => e.status === 'in_review').length;
 
@@ -99,6 +174,8 @@ export default function AdminPage() {
             appear first on their homepage sections.
           </p>
         </div>
+        <div className="flex items-center gap-2">
+        <button type="button" onClick={signOut} className="rounded-full border border-white/20 px-4 py-2 text-sm text-sand-200 hover:border-red-400/60">Sign out</button>
         <button
           type="button"
           onClick={load}
@@ -107,6 +184,7 @@ export default function AdminPage() {
           <RefreshCw className="h-4 w-4" />
           Refresh
         </button>
+        </div>
       </div>
 
       {notice && (
