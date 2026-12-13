@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
-import { CheckSquare, Square, Star, RefreshCw, Save } from 'lucide-react';
+import type { FormEvent } from 'react';
+import { CheckSquare, Square, Star, RefreshCw } from 'lucide-react';
 import { Section } from '@/components/Section';
 import { QUALITY_CHECKLIST_ITEMS } from '@/data/seed';
 import {
@@ -37,18 +38,22 @@ export default function AdminPage() {
       return;
     }
     const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, session) => {
-      setIsAdmin(session?.user?.app_metadata?.role === 'admin');
+      const admin = session?.user?.app_metadata?.role === 'admin';
+      setIsAdmin(admin);
+      setAuthError(session && !admin ? 'This account does not have administrator access.' : null);
       setAuthLoading(false);
     });
     supabase.auth.getSession().then(({ data, error }) => {
       if (error) setAuthError(error.message);
-      setIsAdmin(data.session?.user?.app_metadata?.role === 'admin');
+      const admin = data.session?.user?.app_metadata?.role === 'admin';
+      setIsAdmin(admin);
+      if (data.session && !admin) setAuthError('This account does not have administrator access.');
       setAuthLoading(false);
     });
     return () => subscription.unsubscribe();
   }, []);
 
-  async function signIn(event: React.FormEvent<HTMLFormElement>) {
+  async function signIn(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (!supabase) return;
     setSigningIn(true);
@@ -161,7 +166,6 @@ export default function AdminPage() {
   return (
     <Section>
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <button type="button" onClick={signOut} className="rounded-full border border-white/20 px-4 py-2 text-sm text-sand-200 hover:border-red-400/60">Sign out</button>
         <div>
           <h1 className="text-3xl font-extrabold tracking-tight text-white">Editorial CMS</h1>
           <p className="mt-2 max-w-2xl text-sm text-sand-300">
@@ -170,6 +174,8 @@ export default function AdminPage() {
             appear first on their homepage sections.
           </p>
         </div>
+        <div className="flex items-center gap-2">
+        <button type="button" onClick={signOut} className="rounded-full border border-white/20 px-4 py-2 text-sm text-sand-200 hover:border-red-400/60">Sign out</button>
         <button
           type="button"
           onClick={load}
@@ -178,6 +184,7 @@ export default function AdminPage() {
           <RefreshCw className="h-4 w-4" />
           Refresh
         </button>
+        </div>
       </div>
 
       {notice && (
