@@ -12,10 +12,10 @@ export const SITE_NAV_LINKS: SiteNavLink[] = [
   { href: '/category/cheats', label: 'Cheats' },
   { href: '/category/streamers', label: 'Streamers' },
   { href: '/category/articles', label: 'Articles' },
-  { href: '/legal', label: 'Legal' },
 ];
 
 export const LEGAL_NAV_LINKS: SiteNavLink[] = [
+  { href: '/contact', label: 'Contact Us' },
   { href: '/legal', label: 'Legal Information' },
   { href: '/privacy-policy', label: 'Privacy Policy' },
   { href: '/terms-of-use', label: 'Terms of Use' },
