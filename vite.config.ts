@@ -110,7 +110,7 @@ function sitemapPlugin() {
         },
       ];
       for (const page of staticPages) {
-        const target = path.join(out, page.route.replace(/^\\//, ''), 'index.html');
+        const target = path.join(out, page.route.replace(/^\//, ''), 'index.html');
         mkdirSync(path.dirname(target), { recursive: true });
         writeFileSync(target, withSeo(template, page.route, page.title, page.description, page.body));
       }
