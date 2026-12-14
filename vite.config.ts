@@ -82,10 +82,44 @@ function sitemapPlugin() {
         writeFileSync(target, withSeo(template, route, entry.seo_title || entry.title, entry.meta_description || entry.excerpt, renderEntry(entry)));
       }
 
+
+      const staticPages = [
+        {
+          route: '/contact',
+          title: 'Contact Us | EditSFieldAI',
+          description: 'Contact EditSFieldAI about GTA VI guide corrections, outdated information, broken links, privacy requests, or general questions.',
+          body: '<main id="seo-prerender"><nav><a href="/">Home</a> / Contact Us</nav><article><h1>Contact Us</h1><p>Spotted an outdated detail, an incorrect entry, or a broken link in our Grand Theft Auto VI database? Have a question about the website? Send us a message. We welcome specific feedback that helps us review and improve our pages.</p><h2>What you can contact us about</h2><ul><li>Corrections to character, mission, location, vehicle, or guide pages.</li><li>Outdated information or broken links.</li><li>Privacy requests and copyright concerns.</li><li>General questions about EditSFieldAI.</li></ul><h2>Email</h2><p><a href="mailto:support@editsfieldai.online">support@editsfieldai.online</a></p><p>EditSFieldAI is an independent fan-created GTA VI information resource. It is not affiliated with Rockstar Games or Take-Two Interactive.</p><p><a href="https://www.rockstargames.com/VI">Official Rockstar Games GTA VI website</a> · <a href="https://gta.fandom.com/wiki/Main_Page">GTA Wiki on Fandom (community resource)</a></p></article></main>',
+        },
+        {
+          route: '/privacy-policy',
+          title: 'Privacy Policy | EditSFieldAI',
+          description: 'How EditSFieldAI handles contact messages, technical information, browser storage, embedded videos, hosting services, and advertising technologies.',
+          body: '<main id="seo-prerender"><nav><a href="/">Home</a> / <a href="/legal">Legal</a> / Privacy Policy</nav><article><h1>Privacy Policy</h1><p>Effective date: December 14, 2026</p><h2>About this policy</h2><p>This Privacy Policy explains how EditSFieldAI handles information when you visit editsfieldai.online. The Site is an independent informational website about Grand Theft Auto VI.</p><h2>Information you provide</h2><p>If you contact us, your email application may send us the name, email address, subject, and message you choose to include. Contact us at support@editsfieldai.online.</p><h2>Technical information</h2><p>Our hosting, database, security, and infrastructure providers may process IP addresses, browser and device details, requested pages, referring pages, and request timestamps to deliver and protect the Site. The Site uses Vercel hosting and Supabase database services.</p><h2>Cookies and browser storage</h2><p>The Site stores your optional-media preference in your browser so it can remember whether you accepted or declined optional embedded media. Embedded YouTube content may process information under YouTube policies when loaded or used.</p><h2>Advertising and Google AdSense</h2><p>If Google AdSense or another advertising service is enabled, Google and other third-party vendors may use cookies, web beacons, IP addresses, or similar identifiers to serve, measure, and personalize ads. Learn more at <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. Manage personalization at <a href="https://adssettings.google.com/">Google Ads Settings</a> or review <a href="https://www.aboutads.info/choices/">aboutads.info/choices</a>.</p><h2>Privacy requests</h2><p>Depending on applicable law, you may request access to, correction of, or deletion of personal information. Email support@editsfieldai.online.</p><p><a href="https://www.rockstargames.com/VI">Rockstar Games GTA VI</a> · <a href="https://gta.fandom.com/wiki/Main_Page">GTA Wiki on Fandom (community resource)</a></p></article></main>',
+        },
+        {
+          route: '/terms-of-use',
+          title: 'Terms of Use | EditSFieldAI',
+          description: 'Terms that apply when you browse EditSFieldAI, an independent Grand Theft Auto VI information and fan-reference website.',
+          body: '<main id="seo-prerender"><nav><a href="/">Home</a> / <a href="/legal">Legal</a> / Terms of Use</nav><article><h1>Terms of Use</h1><p>Effective date: December 14, 2026</p><h2>About EditSFieldAI</h2><p>EditSFieldAI is an independent informational website about Grand Theft Auto VI. It is not affiliated with, authorized by, endorsed by, sponsored by, or officially connected to Rockstar Games or Take-Two Interactive.</p><h2>Informational content</h2><p>The Site publishes independent articles, database entries, guides, explanations, and commentary for general informational and entertainment purposes. Information may change or become outdated. We do not guarantee that every page is complete, accurate, or current.</p><h2>Acceptable use</h2><p>You may use the Site for lawful personal and informational purposes. You may not disrupt the Site, attempt unauthorized access, introduce malware, misrepresent the Site as official, or republish substantial original content without permission.</p><h2>Intellectual property</h2><p>Original writing, layout, design, and compilation created for EditSFieldAI are protected by applicable laws. Third-party names, logos, and marks remain the property of their respective owners.</p><h2>Third-party links and advertising</h2><p>External websites and advertising providers operate independently. We do not control or endorse every third-party service or advertisement.</p><h2>No warranties and liability</h2><p>The Site is provided on an as-is and as-available basis. To the fullest extent permitted by law, we disclaim warranties and liability that cannot otherwise be excluded under applicable law.</p><h2>Contact</h2><p>Questions about these terms: <a href="mailto:support@editsfieldai.online">support@editsfieldai.online</a>.</p><p><a href="https://www.rockstargames.com/VI">Rockstar Games GTA VI</a> · <a href="https://gta.fandom.com/wiki/Main_Page">GTA Wiki on Fandom (community resource)</a></p></article></main>',
+        },
+        {
+          route: '/disclaimer',
+          title: 'Disclaimer | EditSFieldAI',
+          description: 'Independent-project notice, information limitations, source approach, trademark notice, and third-party disclosures for EditSFieldAI.',
+          body: '<main id="seo-prerender"><nav><a href="/">Home</a> / <a href="/legal">Legal</a> / Disclaimer</nav><article><h1>Disclaimer</h1><p>Effective date: December 14, 2026</p><h2>Independent website</h2><p>EditSFieldAI is an independent fan-created informational website about Grand Theft Auto VI. It is not affiliated with, authorized by, endorsed by, sponsored by, or officially connected to Rockstar Games or Take-Two Interactive.</p><h2>Informational purpose and accuracy</h2><p>The Site provides independent guides, database entries, explanations, comparisons, and commentary for general informational and entertainment purposes. Information may be incomplete, outdated, or contain errors. We aim to distinguish official information from analysis and community reporting.</p><h2>No official support</h2><p>EditSFieldAI does not provide Rockstar account support, purchase assistance, refunds, console support, or official technical assistance.</p><h2>Copyright, images, and trademarks</h2><p>Third-party images, videos, trademarks, logos, and other materials remain the property of their respective rights holders. Rights concerns can be sent to support@editsfieldai.online.</p><h2>External links and advertising</h2><p>External links and third-party advertising are provided for reference or to support the Site. Their presence does not mean EditSFieldAI endorses every linked service or advertised product.</p><h2>Corrections</h2><p>Send correction reports and source links to <a href="mailto:support@editsfieldai.online">support@editsfieldai.online</a>.</p><p><a href="https://www.rockstargames.com/VI">Rockstar Games GTA VI</a> · <a href="https://gta.fandom.com/wiki/Main_Page">GTA Wiki on Fandom (community resource)</a></p></article></main>',
+        },
+      ];
+      for (const page of staticPages) {
+        const target = path.join(out, page.route.replace(/^\\//, ''), 'index.html');
+        mkdirSync(path.dirname(target), { recursive: true });
+        writeFileSync(target, withSeo(template, page.route, page.title, page.description, page.body));
+      }
+
       const urls = [
         { loc: BASE_URL + '/', priority: '1.0' },
         ...CATEGORIES.map((category) => ({ loc: BASE_URL + category.href, priority: '0.8' })),
         ...published.map((entry) => ({ loc: BASE_URL + '/entry/' + entry.slug, priority: '0.6' })),
+        { loc: BASE_URL + '/contact', priority: '0.5' },
         { loc: BASE_URL + '/legal', priority: '0.4' },
         { loc: BASE_URL + '/privacy-policy', priority: '0.4' },
         { loc: BASE_URL + '/terms-of-use', priority: '0.4' },
@@ -96,7 +130,7 @@ function sitemapPlugin() {
       const robots = 'User-agent: *\nAllow: /\nDisallow: /admin\n\nSitemap: ' + BASE_URL + '/sitemap.xml\n';
       writeFileSync(path.join(out, 'sitemap.xml'), sitemap);
       writeFileSync(path.join(out, 'robots.txt'), robots);
-      console.log('Prerendered homepage, ' + CATEGORIES.length + ' categories and ' + published.length + ' published articles; generated sitemap.xml and robots.txt');
+      console.log('Prerendered homepage, ' + CATEGORIES.length + ' categories, ' + published.length + ' published articles, and contact/legal pages; generated sitemap.xml and robots.txt');
     },
   };
 }
