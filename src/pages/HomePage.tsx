@@ -24,6 +24,8 @@ const SECTION_ORDER: string[] = [
   'comparisons',
   'faqs',
   'articles',
+  'discoveries',
+  'technical',
 ];
 
 const GUIDES_SECTION_NOTE: Record<string, string> = {
