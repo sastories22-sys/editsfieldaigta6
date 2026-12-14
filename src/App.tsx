@@ -10,6 +10,7 @@ import LegalPage from '@/pages/LegalPage';
 import PrivacyPolicyPage from '@/pages/PrivacyPolicyPage';
 import TermsOfUsePage from '@/pages/TermsOfUsePage';
 import DisclaimerPage from '@/pages/DisclaimerPage';
+import ContactPage from '@/pages/ContactPage';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import ScrollToTop from '@/components/ScrollToTop';
@@ -70,6 +71,7 @@ function App() {
           <Route path="/entry/:slug" element={<EntryPage />} />
           <Route path="/search" element={<SearchPage />} />
           <Route path="/legal" element={<LegalPage />} />
+          <Route path="/contact" element={<ContactPage />} />
           <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
           <Route path="/terms-of-use" element={<TermsOfUsePage />} />
           <Route path="/disclaimer" element={<DisclaimerPage />} />
