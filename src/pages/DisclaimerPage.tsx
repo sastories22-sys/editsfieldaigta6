@@ -2,71 +2,94 @@ import LegalPageLayout, { LegalList, LegalSection } from '@/components/LegalPage
 
 export default function DisclaimerPage() {
   const description =
-    'Understand EditSFieldAI’s independent fan-project status, source standards, trademark notice, and limits on GTA VI information.';
+    'Read the independent-project notice, information limitations, source approach, trademark notice, and third-party disclosures for EditSFieldAI.';
 
   return (
     <LegalPageLayout title="Disclaimer" description={description} path="/disclaimer">
-      <LegalSection title="Independent fan project">
+      <LegalSection title="Independent website">
         <p>
-          EditSFieldAI is an independent, fan-created knowledge base about Grand Theft Auto VI. It is
-          not affiliated with, authorized by, endorsed by, sponsored by, or connected to Rockstar
-          Games, Take-Two Interactive, or their subsidiaries and partners.
+          EditSFieldAI is an independent fan-created informational website about Grand Theft Auto VI.
+          It is not affiliated with, authorized by, endorsed by, sponsored by, or officially connected
+          to Rockstar Games, Take-Two Interactive, or their subsidiaries and affiliates.
         </p>
         <p>
           Grand Theft Auto, GTA, Rockstar Games, Take-Two Interactive, character names, locations,
-          logos, and other related marks belong to their respective owners. They are mentioned here to
-          describe the subject of the site and do not imply an official relationship.
+          logos, and related marks belong to their respective owners. They are used on this Site to
+          identify and discuss the subject matter and do not imply an official relationship.
         </p>
       </LegalSection>
 
-      <LegalSection title="How we present information">
+      <LegalSection title="Informational purpose">
         <p>
-          We aim to distinguish official Rockstar information from analysis, community reporting, and
-          expectation. A page may draw on trailers, screenshots, official descriptions, released-game
-          testing, and reputable reporting. When a detail is uncertain or not officially confirmed, it
-          should be read as analysis rather than a promise.
+          The Site provides independent guides, database entries, explanations, comparisons, and
+          commentary for general informational and entertainment purposes. It is not an official
+          game manual, publisher service, or customer-support channel.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="Accuracy and changing information">
+        <p>
+          We make reasonable efforts to review information before publication and to update pages
+          when reliable new information becomes available. However, game information can change,
+          and a page may be incomplete, outdated, or contain an error.
         </p>
         <LegalList>
-          <li>Release dates and platform details can change.</li>
-          <li>Mission, character, map, vehicle, and wildlife information may be incomplete.</li>
-          <li>Cheat inputs, unlock conditions, and gameplay behavior may vary by version or update.</li>
-          <li>Prices, availability, performance, and online features may differ by region or platform.</li>
-          <li>Community reports and third-party sources may contain errors or later corrections.</li>
+          <li>Official announcements and released-game details may change over time.</li>
+          <li>Community reports and third-party coverage may be incomplete or incorrect.</li>
+          <li>Gameplay behavior, unlock requirements, and controls may vary by version or update.</li>
+          <li>Analysis and interpretation are not the same as an official confirmation.</li>
         </LegalList>
-      </LegalSection>
-
-      <LegalSection title="No official advice or guarantee">
         <p>
-          The site is for general reference and entertainment. It does not provide official Rockstar
-          support, technical support for your console or account, legal advice, financial advice, or a
-          guarantee that a guide will produce a particular result in the game.
-        </p>
-        <p>
-          Check Rockstar’s official channels, your platform provider, and the game itself for current
-          information before making a purchase, changing an account, or relying on a time-sensitive
-          detail.
+          Where possible, we distinguish official information from analysis, reporting, and
+          community findings. Readers should check the relevant official source for time-sensitive
+          information.
         </p>
       </LegalSection>
 
-      <LegalSection title="External sources and embedded media">
+      <LegalSection title="No official support or professional advice">
         <p>
-          EditSFieldAI may link to official websites, news publishers, databases, YouTube channels,
-          and other third-party services. We do not control those services and cannot guarantee their
-          accuracy, availability, security, or continued publication.
+          EditSFieldAI does not provide Rockstar account support, purchase assistance, refunds,
+          console support, or official technical assistance. We also do not provide legal, medical,
+          financial, or other professional advice.
         </p>
         <p>
-          An external link or embedded video is provided for context or convenience. It does not mean
-          that EditSFieldAI endorses the creator, product, statement, advertisement, or service shown
-          there.
+          For official game information or publisher support, use the relevant Rockstar Games
+          website or the support service for your gaming platform.
         </p>
       </LegalSection>
 
-      <LegalSection title="Corrections and updates">
+      <LegalSection title="Copyright, images, and trademarks">
         <p>
-          We welcome reports about outdated, unclear, or incorrect information. Content may be revised
-          when Rockstar publishes new material, the released game changes, or a reliable source shows
-          that a detail needs correction. Updates do not create a guarantee that every page is current
-          at every moment.
+          Third-party images, videos, trademarks, logos, and other materials remain the property of
+          their respective rights holders. Their appearance on this Site does not mean that
+          EditSFieldAI owns or has been endorsed by the rights holder. We aim to identify sources
+          where appropriate and review rights concerns reported to us.
+        </p>
+        <p>
+          If you believe material on this Site infringes your rights, email
+          support@editsfieldai.online with the page address and a description of the concern so it
+          can be reviewed.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="External links and advertising">
+        <p>
+          This Site may link to official publisher pages, community-maintained resources, news
+          publishers, and other third-party services. We do not control their content, availability,
+          accuracy, or privacy practices.
+        </p>
+        <p>
+          The Site may display third-party advertising, including Google AdSense, if advertising is
+          enabled. The presence of an advertisement does not mean that EditSFieldAI endorses the
+          advertised product or service.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="Corrections and contact">
+        <p>
+          We welcome reports about inaccurate, outdated, or unclear information. Please include the
+          page URL and, where possible, a reliable source supporting the suggested correction.
+          Contact support@editsfieldai.online or use the <a className="text-miami-300 underline hover:text-white" href="/contact">Contact Us page</a>.
         </p>
       </LegalSection>
     </LegalPageLayout>
